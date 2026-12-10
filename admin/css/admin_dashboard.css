@@ -1,0 +1,366 @@
+/* =========================================
+   GLOWCARE ADMIN DASHBOARD CSS
+========================================= */
+
+
+/* Dashboard Wrapper */
+
+.dashboard{
+
+    width:100%;
+
+}
+
+
+/* =========================================
+   WELCOME HEADER
+========================================= */
+
+
+.dashboard-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #2e7d32,
+        #66bb6a
+    );
+
+    padding:35px;
+
+    border-radius:22px;
+
+    color:white;
+
+    margin-bottom:35px;
+
+    box-shadow:
+    0 10px 25px rgba(46,125,50,.25);
+
+}
+
+
+
+.welcome-card h2{
+
+    font-size:28px;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.welcome-card p{
+
+    opacity:.9;
+
+    font-size:16px;
+
+}
+
+
+
+/* =========================================
+   DASHBOARD GRID
+========================================= */
+
+
+.dashboard-grid{
+
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+
+}
+
+
+
+
+/* =========================================
+   DASHBOARD CARD
+========================================= */
+
+
+.dashboard-card{
+
+
+    background:white;
+
+    padding:28px;
+
+    border-radius:20px;
+
+    text-decoration:none;
+
+    color:#333;
+
+    position:relative;
+
+    overflow:hidden;
+
+    box-shadow:
+
+    0 8px 25px rgba(0,0,0,.08);
+
+
+    transition:.35s;
+
+
+}
+
+
+
+.dashboard-card:hover{
+
+
+    transform:translateY(-8px);
+
+
+    box-shadow:
+
+    0 15px 35px rgba(0,0,0,.15);
+
+
+}
+
+
+
+.dashboard-card::before{
+
+
+    content:"";
+
+    position:absolute;
+
+    width:120px;
+
+    height:120px;
+
+    background:#e8f5e9;
+
+    border-radius:50%;
+
+    right:-40px;
+
+    top:-40px;
+
+    z-index:0;
+
+
+}
+
+
+
+
+.dashboard-card > *{
+
+    position:relative;
+
+    z-index:1;
+
+}
+
+
+
+
+/* =========================================
+   ICON BOX
+========================================= */
+
+
+.dashboard-icon{
+
+
+    width:65px;
+
+    height:65px;
+
+    background:#2e7d32;
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:18px;
+
+    font-size:30px;
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+
+.dashboard-card h3{
+
+
+    font-size:18px;
+
+    color:#555;
+
+    margin-bottom:12px;
+
+
+}
+
+
+
+
+.dashboard-card h2{
+
+
+    font-size:32px;
+
+    color:#1b5e20;
+
+    margin-bottom:8px;
+
+
+}
+
+
+
+
+.dashboard-card p{
+
+
+    color:#777;
+
+    font-size:14px;
+
+
+}
+
+
+
+/* =========================================
+   DIFFERENT CARD COLORS
+========================================= */
+
+
+.dashboard-card:nth-child(4)
+.dashboard-icon{
+
+
+background:#43a047;
+
+
+}
+
+
+
+.dashboard-card:nth-child(5)
+.dashboard-icon{
+
+
+background:#f9a825;
+
+
+}
+
+
+
+.dashboard-card:nth-child(8)
+.dashboard-icon{
+
+
+background:#e53935;
+
+
+}
+
+
+
+.dashboard-card:nth-child(9)
+.dashboard-icon{
+
+
+background:#1565c0;
+
+
+}
+
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+
+@media(max-width:900px){
+
+
+.dashboard-header{
+
+
+    padding:25px;
+
+}
+
+
+.dashboard-header i{
+
+
+    display:none;
+
+
+}
+
+
+.dashboard-grid{
+
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+
+}
+
+
+
+}
+
+
+
+
+@media(max-width:600px){
+
+
+.dashboard-grid{
+
+
+    grid-template-columns:1fr;
+
+
+}
+
+
+
+.dashboard-header h2{
+
+
+    font-size:22px;
+
+
+}
+
+
+
+}

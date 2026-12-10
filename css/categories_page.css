@@ -1,0 +1,350 @@
+/* =========================================================
+   GLOWCARE - CATEGORIES PAGE
+   css/categories_page.css
+========================================================= */
+
+:root {
+    --primary-green: #2e7d32;
+    --primary-dark: #173d27;
+    --primary-light: #e8f5e9;
+    --bg-cream: #fbfcfb;
+    --bg-white: #ffffff;
+    --text-main: #33483a;
+    --text-muted: #7b8780;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Poppins', sans-serif;
+    --transition: all 0.3s ease;
+    --shadow-sm: 0 4px 15px rgba(20, 83, 45, 0.05);
+    --shadow-md: 0 10px 30px rgba(20, 83, 45, 0.08);
+    --shadow-lg: 0 20px 40px rgba(20, 83, 45, 0.12);
+}
+
+body {
+    background-color: var(--bg-cream);
+    font-family: var(--font-body);
+    color: var(--text-main);
+}
+
+/* =========================================================
+   HERO SECTION
+========================================================= */
+.categories-hero {
+    background: linear-gradient(135deg, #f1f9f2 0%, #e2f0e5 100%);
+    padding: 80px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.categories-hero-content {
+    max-width: 700px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.categories-eyebrow {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--primary-green);
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    background: rgba(46, 125, 50, 0.1);
+    padding: 6px 16px;
+    border-radius: 20px;
+}
+
+.categories-hero h1 {
+    font-family: var(--font-heading);
+    font-size: 52px;
+    font-weight: 700;
+    color: var(--primary-dark);
+    margin-bottom: 15px;
+}
+
+.categories-hero p {
+    font-size: 16px;
+    color: var(--text-muted);
+    margin-bottom: 30px;
+}
+
+.categories-total {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #ffffff;
+    padding: 10px 24px;
+    border-radius: 30px;
+    box-shadow: var(--shadow-sm);
+    font-weight: 600;
+    color: var(--primary-dark);
+    font-size: 14px;
+}
+
+.categories-total i {
+    color: var(--primary-green);
+    font-size: 18px;
+}
+
+/* =========================================================
+   CATEGORY SECTION
+========================================================= */
+.category-section {
+    padding: 80px 5% 100px;
+    max-width: 1450px;
+    margin: 0 auto;
+}
+
+.category-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.section-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--primary-green);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.category-section-header h2 {
+    font-family: var(--font-heading);
+    font-size: 38px;
+    color: var(--primary-dark);
+    margin: 0;
+}
+
+.all-products-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--primary-green);
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.all-products-link:hover {
+    color: var(--primary-dark);
+    transform: translateX(5px);
+}
+
+/* =========================================================
+   CATEGORY GRID
+========================================================= */
+.shop-category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+/* =========================================================
+   CATEGORY CARD
+========================================================= */
+.shop-category-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-white);
+    border-radius: 20px;
+    overflow: hidden;
+    text-decoration: none;
+    border: 1px solid #e5ebe7;
+    transition: var(--transition);
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    height: 100%;
+}
+
+.shop-category-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+    border-color: rgba(46, 125, 50, 0.2);
+}
+
+/* --- IMAGE AREA --- */
+.shop-category-image {
+    position: relative;
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    background: #f8faf9; /* Light grey so white products show up */
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.shop-category-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: transform 0.6s ease;
+}
+
+.shop-category-card:hover .shop-category-image img {
+    transform: scale(1.08);
+}
+
+/* Product Count Pill */
+.category-product-count {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(5px);
+    color: var(--primary-dark);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    z-index: 2;
+}
+
+/* --- CONTENT --- */
+.shop-category-content {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    position: relative;
+}
+
+/* The Number Badge (Moved to Top Left of Image Area) */
+.category-number {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: var(--primary-green);
+    color: #ffffff;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-family: var(--font-heading);
+    font-size: 18px;
+    font-weight: 700;
+    box-shadow: 0 4px 10px rgba(46, 125, 50, 0.3);
+    z-index: 2;
+}
+
+.shop-category-content h2 {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    color: var(--primary-dark);
+    margin-top: 0;
+    margin-bottom: 12px;
+    transition: var(--transition);
+}
+
+.shop-category-card:hover .shop-category-content h2 {
+    color: var(--primary-green);
+}
+
+.category-desc {
+    font-size: 15px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 25px;
+    flex: 1;
+}
+
+/* --- BUTTON --- */
+.shop-view-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--primary-green);
+    margin-top: auto;
+    transition: var(--transition);
+}
+
+.shop-arrow {
+    width: 32px;
+    height: 32px;
+    background: var(--primary-light);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.shop-category-card:hover .shop-arrow {
+    background: var(--primary-green);
+    color: #ffffff;
+    transform: translateX(5px);
+}
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+.categories-empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 80px 20px;
+    background: var(--bg-white);
+    border-radius: 20px;
+    border: 2px dashed #dce5df;
+}
+
+.categories-empty-icon {
+    font-size: 50px;
+    color: #b9cbbd;
+    margin-bottom: 20px;
+}
+
+.categories-empty h2 {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    color: var(--primary-dark);
+    margin-bottom: 10px;
+}
+
+.categories-empty p {
+    color: var(--text-muted);
+    margin-bottom: 30px;
+}
+
+.empty-products-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--primary-green);
+    color: #ffffff;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.empty-products-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(46, 125, 50, 0.3);
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+@media (max-width: 768px) {
+    .categories-hero h1 { font-size: 38px; }
+    .category-section-header { flex-direction: column; align-items: flex-start; }
+    .shop-category-grid { grid-template-columns: 1fr; }
+    .shop-category-image { height: 240px; }
+}

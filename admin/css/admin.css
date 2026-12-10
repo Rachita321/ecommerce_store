@@ -1,0 +1,160 @@
+/* =========================================================
+   GLOWCARE ADMIN — GLOBAL LAYOUT
+========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+
+    font-family: 'Inter', 'Poppins', -apple-system, sans-serif;
+    color: #1a1a1a;
+
+    background: #f4f5f4;
+
+    -webkit-font-smoothing: antialiased;
+}
+
+
+/* =========================================================
+   WRAPPER — holds sidebar + main side by side
+========================================================= */
+
+.admin-wrapper {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+
+/* =========================================================
+   MAIN CONTENT AREA — sits to the right of the sidebar
+========================================================= */
+
+.main {
+    flex: 1;
+    min-width: 0;
+
+    margin-left: 260px;   /* matches sidebar width */
+
+    padding: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    background: #f4f5f4;
+
+    transition: margin-left 0.3s ease;
+
+    min-height: 100vh;
+}
+
+
+/* Content area inside main */
+
+.main .content {
+    flex: 1;
+
+    padding: 28px 32px 60px;
+
+    width: 100%;
+    max-width: none;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .main {
+        margin-left: 0;
+    }
+
+    .main .content {
+        padding: 20px 16px 50px;
+    }
+}
+
+
+/* =========================================================
+   FLASH MESSAGES (shared across admin pages)
+========================================================= */
+
+.alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    padding: 14px 18px;
+    margin-bottom: 22px;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.alert i {
+    font-size: 18px;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.alert-success {
+    background: #eef4ee;
+    border: 1px solid #d4e7d6;
+    color: #1b5e20;
+}
+
+.alert-danger {
+    background: #fdf2f1;
+    border: 1px solid #f0d4d2;
+    color: #c62828;
+}
+
+.alert-info {
+    background: #eef6ff;
+    border: 1px solid #cfe4fb;
+    color: #1a4d80;
+}
+
+
+/* =========================================================
+   PAGE HEADER (shared across admin pages)
+========================================================= */
+
+.page-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+    gap: 16px;
+
+    margin-bottom: 26px;
+}
+
+.page-header h1 {
+    margin: 0 0 4px;
+
+    color: #0d0d0d;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.page-header p {
+    margin: 0;
+
+    color: #767676;
+    font-size: 14px;
+}

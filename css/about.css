@@ -1,0 +1,498 @@
+/* =========================================================
+   GLOWCARE - ABOUT US PAGE
+   css/about.css
+========================================================= */
+
+/* =========================================
+   VARIABLES & RESET
+========================================= */
+:root {
+    --primary-green: #2e7d32;
+    --primary-dark: #173d27;
+    --primary-light: #e8f5e9;
+    
+    --bg-cream: #fbfcfb;
+    --bg-white: #ffffff;
+    
+    --text-main: #33483a;
+    --text-muted: #7b8780;
+    
+    --font-heading: 'Cormorant Garamond', serif;
+    --font-body: 'Poppins', sans-serif;
+    
+    --transition: all 0.3s ease;
+    --shadow-sm: 0 4px 15px rgba(20, 83, 45, 0.05);
+    --shadow-md: 0 10px 30px rgba(20, 83, 45, 0.08);
+    --shadow-lg: 0 20px 40px rgba(20, 83, 45, 0.12);
+}
+
+.about-page {
+    font-family: var(--font-body);
+    color: var(--text-main);
+    background-color: var(--bg-cream);
+    overflow-x: hidden;
+    line-height: 1.7;
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h3,
+.about-page h4 {
+    font-family: var(--font-heading);
+    color: var(--primary-dark);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.about-page p {
+    color: var(--text-muted);
+    font-size: 15px;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+.about-hero {
+    background: linear-gradient(135deg, #f1f9f2 0%, #e2f0e5 100%);
+    padding: 100px 0 80px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Decorative background circle */
+.about-hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -10%;
+    width: 500px;
+    height: 500px;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.about-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.about-hero h1 {
+    font-size: 56px;
+    letter-spacing: -1px;
+    margin-bottom: 20px;
+}
+
+.about-hero p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto;
+    color: #4a5f51;
+}
+
+/* =========================================
+   OUR STORY
+========================================= */
+.about-story {
+    padding: 100px 0;
+    background: var(--bg-white);
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.story-image {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
+.story-image::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    pointer-events: none;
+}
+
+.story-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.story-image:hover img {
+    transform: scale(1.03);
+}
+
+.story-content h2 {
+    font-size: 42px;
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.story-content h2::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 60px;
+    height: 3px;
+    background: var(--primary-green);
+    border-radius: 3px;
+}
+
+.story-content p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+/* =========================================
+   WHY CHOOSE US
+========================================= */
+.why-us {
+    padding: 100px 0;
+    background: var(--bg-cream);
+}
+
+.why-us h2 {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 60px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background: var(--bg-white);
+    padding: 40px 30px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(46, 125, 50, 0.05);
+    transition: var(--transition);
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-md);
+    border-color: rgba(46, 125, 50, 0.2);
+}
+
+.feature-card i {
+    font-size: 40px;
+    color: var(--primary-green);
+    margin-bottom: 20px;
+    display: inline-block;
+    background: var(--primary-light);
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    transition: var(--transition);
+}
+
+.feature-card:hover i {
+    background: var(--primary-green);
+    color: #fff;
+    transform: rotateY(360deg);
+}
+
+.feature-card h4 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* =========================================
+   MISSION & VISION
+========================================= */
+.mission {
+    padding: 80px 0;
+    background: var(--bg-white);
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.mission-box {
+    background: linear-gradient(135deg, #fbfdfb 0%, #f4f9f5 100%);
+    padding: 50px 40px;
+    border-radius: 20px;
+    border-left: 5px solid var(--primary-green);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+}
+
+.mission-box:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-5px);
+}
+
+.mission-box h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.mission-box p {
+    font-size: 16px;
+    margin: 0;
+}
+
+/* =========================================
+   STATS SECTION
+========================================= */
+.stats {
+    padding: 80px 0;
+    background: var(--primary-green);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Subtle pattern overlay */
+.stats::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: radial-gradient(rgba(255,255,255,0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+    opacity: 0.5;
+}
+
+.stats .container {
+    position: relative;
+    z-index: 2;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    text-align: center;
+}
+
+.stat-box h2 {
+    font-family: var(--font-body);
+    font-size: 48px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 10px;
+    line-height: 1;
+}
+
+.stat-box p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+/* =========================================
+   TEAM SECTION
+========================================= */
+.team {
+    padding: 100px 0;
+    background: var(--bg-cream);
+}
+
+.section-title {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 60px;
+}
+
+.section-title span {
+    display: inline-block;
+    color: var(--primary-green);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    background: var(--primary-light);
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+.section-title h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.member {
+    background: var(--bg-white);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    text-align: center;
+    padding: 40px 20px 30px; /* Added top padding */
+    border: 1px solid rgba(46, 125, 50, 0.05);
+}
+
+.member:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+    border-color: rgba(46, 125, 50, 0.2);
+}
+
+/* THIS IS THE FIX FOR THE IMAGES */
+.member img {
+    width: 160px; /* Fixed width */
+    height: 160px; /* Fixed height */
+    object-fit: cover; /* Crops the image perfectly into a circle */
+    border-radius: 50%; /* Makes it a circle */
+    margin: 0 auto 20px; /* Centers it and adds bottom space */
+    display: block;
+    border: 4px solid var(--primary-light); /* Adds a nice green border */
+    transition: var(--transition);
+}
+
+.member:hover img {
+    border-color: var(--primary-green); /* Border turns dark green on hover */
+    transform: scale(1.05);
+}
+
+.member h4 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.member span {
+    display: block;
+    color: var(--primary-green);
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.member p {
+    font-size: 14px;
+    padding: 0 10px;
+    margin: 0;
+    color: var(--text-muted);
+}
+
+/* =========================================
+   PROMISE SECTION
+========================================= */
+.promise {
+    padding: 100px 0;
+    text-align: center;
+    background: var(--bg-white);
+}
+
+.promise h2 {
+    font-size: 46px;
+    margin-bottom: 25px;
+}
+
+.promise p {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.shop-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 40px;
+    background: var(--primary-green);
+    color: #fff;
+    font-weight: 600;
+    font-size: 16px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: var(--transition);
+    box-shadow: 0 10px 25px rgba(46, 125, 50, 0.3);
+}
+
+.shop-btn:hover {
+    background: var(--primary-dark);
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(46, 125, 50, 0.4);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+@media (max-width: 1024px) {
+    .features, .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .about-hero h1 { font-size: 46px; }
+    .story-grid { gap: 40px; }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 50px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-hero { padding: 70px 0 50px; }
+    .about-hero h1 { font-size: 38px; }
+    
+    .about-story, .why-us, .team, .promise { padding: 70px 0; }
+    
+    .story-grid, .mission-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .story-image { order: -1; } /* Image on top for mobile */
+    
+    .why-us h2, .section-title h2, .promise h2 { font-size: 34px; }
+    
+    .features { grid-template-columns: 1fr; }
+    .team-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+    
+    .mission-box { padding: 30px 25px; }
+}
+
+@media (max-width: 480px) {
+    .about-hero h1 { font-size: 32px; }
+    
+    .stats-grid { grid-template-columns: 1fr; }
+    .stat-box h2 { font-size: 40px; }
+    
+    .promise h2 { font-size: 28px; }
+    
+    .shop-btn {
+        width: 100%;
+    }
+}

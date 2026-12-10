@@ -1,0 +1,277 @@
+/* =========================================================
+   GLOWCARE - RECOMMENDATIONS / POPULAR PICKS
+   ========================================================= */
+
+.recommendations {
+    padding: 80px 5%;
+    background: #fbfcfb; /* Slightly off-white to contrast with Best Sellers */
+    overflow: hidden;
+}
+
+.recommendations-container {
+    max-width: 1450px;
+    margin: 0 auto;
+}
+
+/* --- HEADER --- */
+.recommendations .section-header {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.recommendation-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #e8f5e9;
+    color: #2e7d32;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 8px 18px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+}
+
+.recommendations .section-header h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 46px;
+    font-weight: 700;
+    color: #173d27;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.recommendations .section-subtitle {
+    font-family: "Poppins", sans-serif;
+    font-size: 17px;
+    color: #66756a;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* --- PRODUCT GRID --- */
+.recommendations .product-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* --- PRODUCT CARD --- */
+.recommendations .product-card {
+    background: #ffffff;
+    border: 1px solid #e2ebe3;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 8px 25px rgba(35, 80, 42, 0.05);
+}
+
+.recommendations .product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 35px rgba(35, 80, 42, 0.12);
+}
+
+/* --- WISHLIST HEART --- */
+.recommendations .wishlist {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    width: 42px;
+    height: 42px;
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    z-index: 10;
+    transition: all 0.3s ease;
+}
+
+.recommendations .wishlist:hover {
+    transform: scale(1.1);
+    background: #fff0f0;
+}
+
+.recommendations .wishlist i {
+    font-size: 20px;
+}
+
+/* --- IMAGE --- */
+.recommendations .product-image-box {
+    width: 100%;
+    height: 270px;
+    background: #f8faf9;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.recommendations .product-image-box img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.recommendations .product-card:hover .product-image-box img {
+    transform: scale(1.06);
+}
+
+/* --- PRODUCT INFO --- */
+.recommendations .product-info {
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    text-align: left;
+}
+
+.recommendations .recommendation-category {
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    color: #8b9e91;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.recommendations .product-info h3 {
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #173d27;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    min-height: 56px; /* Keeps cards aligned */
+}
+
+/* --- PRICE DISPLAY --- */
+.recommendations .recommendation-price-box {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+    min-height: 34px;
+}
+
+.recommendations .discounted-price {
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: #2e7d32;
+    white-space: nowrap;
+}
+
+.recommendations .price {
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #173d27;
+    white-space: nowrap;
+}
+
+.recommendations .old-price {
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    color: #8b8f8b;
+    text-decoration: line-through;
+    white-space: nowrap;
+}
+
+.recommendations .discount-badge {
+    background: #1b5e20;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+/* --- BUTTON --- */
+.recommendations .view-btn {
+    width: 100%;
+    padding: 14px;
+    background: #2e7d32;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    transition: all 0.3s ease;
+    margin-top: auto;
+}
+
+.recommendations .view-btn:hover {
+    background: #1b5e20;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(46, 125, 50, 0.2);
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1200px) {
+    .recommendations .product-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+@media (max-width: 992px) {
+    .recommendations {
+        padding: 60px 5%;
+    }
+    
+    .recommendations .section-header h2 {
+        font-size: 38px;
+    }
+    
+    .recommendations .product-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .recommendations {
+        padding: 50px 5%;
+    }
+    
+    .recommendations .section-header h2 {
+        font-size: 32px;
+    }
+    
+    .recommendations .product-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .recommendations .product-image-box {
+        height: 240px;
+    }
+    
+    .recommendations .product-info h3 {
+        min-height: auto;
+    }
+}

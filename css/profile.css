@@ -1,0 +1,225 @@
+/* GlowCare profile and edit-profile pages */
+
+body {
+    background: linear-gradient(135deg, #f5faf5 0%, #eef6f0 100%);
+}
+
+.profile-alert-wrap {
+    margin-top: 1.25rem;
+}
+
+.profile-container {
+    display: flex;
+    justify-content: center;
+    padding: clamp(2rem, 5vw, 4.5rem) 1.25rem 3.5rem;
+}
+
+.profile-card {
+    width: min(100%, 960px);
+    padding: clamp(1.5rem, 4vw, 3rem);
+    background: #fff;
+    border: 1px solid rgba(46, 125, 50, .12);
+    border-radius: 1.5rem;
+    box-shadow: 0 1rem 2.5rem rgba(27, 65, 35, .10);
+}
+
+.profile-hero,
+.upload-box {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.profile-hero {
+    justify-content: center;
+    text-align: left;
+}
+
+.profile-image-link {
+    flex: 0 0 auto;
+}
+
+.profile-img,
+.upload-profile-img {
+    display: block;
+    width: 10.5rem;
+    height: 10.5rem;
+    object-fit: cover;
+    border-radius: 50%;
+    border: .35rem solid #2e7d32;
+    box-shadow: 0 .65rem 1.8rem rgba(46, 125, 50, .22);
+}
+
+.profile-kicker {
+    margin: 0 0 .25rem;
+    color: #2e7d32;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.profile-card h1 {
+    margin: 0;
+    color: #1f5f28;
+    font-size: clamp(1.75rem, 4vw, 2.3rem);
+    font-weight: 800;
+}
+
+.member,
+.profile-page-heading > p,
+.upload-content > p {
+    margin: .35rem 0 0;
+    color: #6c757d;
+}
+
+.profile-divider {
+    height: 1px;
+    margin: 2rem 0;
+    background: #e4eee5;
+}
+
+.info-card {
+    height: 100%;
+    padding: 1.2rem 1.25rem;
+    background: #fbfdfb;
+    border: 1px solid #e1ece3;
+    border-radius: 1rem;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-.2rem);
+    box-shadow: 0 .75rem 1.5rem rgba(27, 65, 35, .08);
+}
+
+.info-card h2,
+.upload-content h2 {
+    margin: 0 0 .5rem;
+    color: #287332;
+    font-size: .86rem;
+    font-weight: 700;
+}
+
+.info-card p {
+    margin: 0;
+    overflow-wrap: anywhere;
+    color: #343a40;
+}
+
+.empty {
+    color: #8a9690;
+    font-style: italic;
+}
+
+.profile-actions,
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin-top: 2rem;
+}
+
+.profile-actions {
+    justify-content: center;
+}
+
+.profile-actions .btn,
+.form-actions .btn,
+.upload-btn {
+    min-width: 9.5rem;
+    padding: .7rem 1.05rem;
+    border-radius: .75rem;
+    font-weight: 650;
+}
+
+.profile-page-heading {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.upload-box {
+    justify-content: center;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    background: #f5fbf6;
+    border: 2px dashed #78ae7d;
+    border-radius: 1.1rem;
+}
+
+.upload-content {
+    width: min(100%, 28rem);
+}
+
+.profile-card .form-label {
+    margin-bottom: .45rem;
+    color: #255f2d;
+    font-weight: 700;
+}
+
+.profile-card .form-control,
+.profile-card .form-select {
+    min-height: 2.9rem;
+    border-color: #d6e3d8;
+    border-radius: .7rem;
+}
+
+.profile-card textarea.form-control {
+    min-height: auto;
+}
+
+.profile-card .form-control:focus,
+.profile-card .form-select:focus {
+    border-color: #4b9a55;
+    box-shadow: 0 0 0 .25rem rgba(46, 125, 50, .14);
+}
+
+.profile-card .form-control[readonly] {
+    background: #f5f7f5;
+}
+
+.upload-btn {
+    margin-top: .85rem;
+}
+
+.form-actions {
+    justify-content: flex-end;
+}
+
+.save-btn {
+    min-width: 11rem !important;
+}
+
+@media (max-width: 575.98px) {
+    .profile-container {
+        padding-inline: .85rem;
+    }
+
+    .profile-card {
+        border-radius: 1.1rem;
+    }
+
+    .profile-hero,
+    .upload-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-img,
+    .upload-profile-img {
+        width: 8rem;
+        height: 8rem;
+    }
+
+    .profile-actions,
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .profile-actions .btn,
+    .form-actions .btn,
+    .upload-btn {
+        width: 100%;
+    }
+}
+

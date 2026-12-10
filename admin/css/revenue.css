@@ -1,0 +1,453 @@
+/* =========================================================
+   GLOWCARE ADMIN — REVENUE DASHBOARD
+========================================================= */
+
+:root {
+    --rvn-green:        #2e7d32;
+    --rvn-green-dark:   #1b5e20;
+    --rvn-green-tint:   #eef4ee;
+
+    --rvn-blue:         #1565c0;
+    --rvn-blue-tint:    #e8f0fc;
+
+    --rvn-purple:       #6a1b9a;
+    --rvn-purple-tint:  #f2e7f8;
+
+    --rvn-amber:        #b8860b;
+    --rvn-amber-tint:   #fdf6e3;
+
+    --rvn-red:          #c62828;
+    --rvn-red-tint:     #fdf2f1;
+
+    --rvn-ink-900:      #0d0d0d;
+    --rvn-ink-700:      #2b2b2b;
+    --rvn-ink-500:      #5c5c5c;
+    --rvn-ink-400:      #808080;
+    --rvn-ink-300:      #a8a8a8;
+
+    --rvn-border:       #e5e5e5;
+    --rvn-border-soft:  #f0f0f0;
+    --rvn-bg-soft:      #f7f8f7;
+
+    --rvn-radius:       12px;
+    --rvn-radius-sm:    8px;
+}
+
+
+/* =========================================================
+   PAGE WRAPPER
+========================================================= */
+
+.revenue-page {
+    width: 100%;
+    padding: 0;
+    font-family: 'Inter', 'Poppins', -apple-system, sans-serif;
+    color: var(--rvn-ink-900);
+}
+
+
+/* =========================================================
+   STATS GRID
+========================================================= */
+
+.revenue-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin-bottom: 32px;
+}
+
+
+.revenue-stat-card {
+    position: relative;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+
+    padding: 22px 24px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--rvn-border);
+    border-radius: var(--rvn-radius);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.revenue-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+    border-color: #d0d0d0;
+}
+
+
+/* Accent stripe */
+.revenue-stat-card::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 4px;
+    height: 100%;
+
+    background: currentColor;
+}
+
+.revenue-stat-card.accent-green  { color: var(--rvn-green); }
+.revenue-stat-card.accent-blue   { color: var(--rvn-blue); }
+.revenue-stat-card.accent-purple { color: var(--rvn-purple); }
+.revenue-stat-card.accent-amber  { color: var(--rvn-amber); }
+.revenue-stat-card.accent-red    { color: var(--rvn-red); }
+
+
+/* Icon */
+.revenue-stat-card .stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+
+    border-radius: 12px;
+
+    font-size: 22px;
+}
+
+.revenue-stat-card.accent-green .stat-icon {
+    background: var(--rvn-green-tint);
+    color: var(--rvn-green-dark);
+}
+
+.revenue-stat-card.accent-blue .stat-icon {
+    background: var(--rvn-blue-tint);
+    color: var(--rvn-blue);
+}
+
+.revenue-stat-card.accent-purple .stat-icon {
+    background: var(--rvn-purple-tint);
+    color: var(--rvn-purple);
+}
+
+.revenue-stat-card.accent-amber .stat-icon {
+    background: var(--rvn-amber-tint);
+    color: var(--rvn-amber);
+}
+
+.revenue-stat-card.accent-red .stat-icon {
+    background: var(--rvn-red-tint);
+    color: var(--rvn-red);
+}
+
+
+/* Content */
+.revenue-stat-card .stat-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.revenue-stat-card .stat-label {
+    display: block;
+    margin-bottom: 6px;
+
+    color: var(--rvn-ink-500);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
+
+.revenue-stat-card .stat-value {
+    margin: 0 0 6px;
+
+    color: var(--rvn-ink-900);
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+
+    word-break: break-word;
+}
+
+.revenue-stat-card .stat-note {
+    display: block;
+
+    color: var(--rvn-ink-400);
+    font-size: 12.5px;
+    font-weight: 400;
+}
+
+
+/* =========================================================
+   TABLE CARD
+========================================================= */
+
+.revenue-table-card {
+    background: #ffffff;
+
+    border: 1px solid var(--rvn-border);
+    border-radius: var(--rvn-radius);
+
+    overflow: hidden;
+
+    margin-bottom: 30px;
+}
+
+
+/* Header */
+.revenue-table-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    padding: 22px 26px;
+
+    border-bottom: 1px solid var(--rvn-border-soft);
+}
+
+.revenue-table-header h2 {
+    margin: 0 0 4px;
+
+    color: var(--rvn-ink-900);
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+.revenue-table-header p {
+    margin: 0;
+
+    color: var(--rvn-ink-400);
+    font-size: 13px;
+}
+
+.revenue-table-count {
+    padding: 6px 14px;
+
+    color: var(--rvn-ink-500);
+    background: var(--rvn-bg-soft);
+
+    border-radius: 999px;
+
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+}
+
+
+/* Wrapper */
+.revenue-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+/* Table */
+.revenue-table {
+    width: 100%;
+    border-collapse: collapse;
+
+    font-size: 13.5px;
+}
+
+.revenue-table thead {
+    background: #fafcfa;
+}
+
+.revenue-table th {
+    padding: 14px 22px;
+
+    color: var(--rvn-ink-500);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    text-align: left;
+    white-space: nowrap;
+
+    border-bottom: 1px solid var(--rvn-border-soft);
+}
+
+.revenue-table th.text-end {
+    text-align: right;
+}
+
+.revenue-table td {
+    padding: 16px 22px;
+
+    color: var(--rvn-ink-700);
+    font-size: 13.5px;
+
+    border-bottom: 1px solid var(--rvn-border-soft);
+
+    vertical-align: middle;
+}
+
+.revenue-table td.text-end {
+    text-align: right;
+}
+
+.revenue-table tbody tr {
+    transition: background 0.15s ease;
+}
+
+.revenue-table tbody tr:hover {
+    background: #fafcfa;
+}
+
+.revenue-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* Muted text */
+.revenue-table .muted {
+    color: var(--rvn-ink-300);
+}
+
+
+/* =========================================================
+   BADGES
+========================================================= */
+
+.badge-payment,
+.badge-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    padding: 5px 11px;
+
+    border-radius: 999px;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+
+    white-space: nowrap;
+}
+
+.badge-payment.paid {
+    background: var(--rvn-green-tint);
+    color: var(--rvn-green-dark);
+}
+
+.badge-payment.pending {
+    background: var(--rvn-amber-tint);
+    color: var(--rvn-amber);
+}
+
+.badge-payment.default {
+    background: #f2f2f2;
+    color: var(--rvn-ink-500);
+}
+
+.badge-status.delivered {
+    background: var(--rvn-green-tint);
+    color: var(--rvn-green-dark);
+}
+
+.badge-status.cancelled {
+    background: var(--rvn-red-tint);
+    color: var(--rvn-red);
+}
+
+.badge-status.placed {
+    background: var(--rvn-blue-tint);
+    color: var(--rvn-blue);
+}
+
+.badge-status.default {
+    background: #f2f2f2;
+    color: var(--rvn-ink-500);
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.revenue-empty {
+    padding: 60px 20px !important;
+
+    text-align: center;
+
+    color: var(--rvn-ink-400);
+}
+
+.revenue-empty i {
+    display: block;
+
+    margin-bottom: 12px;
+
+    font-size: 40px;
+    color: #d0d0d0;
+}
+
+.revenue-empty p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .revenue-stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+    }
+
+    .revenue-stat-card {
+        padding: 18px 18px;
+    }
+
+    .revenue-stat-card .stat-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 18px;
+    }
+
+    .revenue-stat-card .stat-value {
+        font-size: 18px;
+    }
+
+    .revenue-table-header {
+        padding: 18px 20px;
+    }
+
+    .revenue-table th,
+    .revenue-table td {
+        padding: 12px 14px;
+        font-size: 12.5px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .revenue-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .revenue-stat-card .stat-value {
+        font-size: 17px;
+    }
+}

@@ -1,0 +1,743 @@
+/* =========================================================
+   GLOWCARE DELIVERY PARTNER - EDIT PROFILE
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f4f8f5;
+    color: #26352a;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   TOP BAR
+========================================================= */
+
+.profile-topbar {
+    min-height: 70px;
+
+    padding: 0 32px;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #e5ece7;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 100;
+}
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #52705a;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: 0.2s ease;
+}
+
+.back-btn:hover {
+    color: #1b5e20;
+}
+
+.back-btn i {
+    font-size: 17px;
+}
+
+
+.topbar-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    color: #1b5e20;
+
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.topbar-title i {
+    font-size: 21px;
+}
+
+
+.topbar-role {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 8px 13px;
+
+    background: #e8f5e9;
+
+    color: #2e7d32;
+
+    border: 1px solid #c8e6c9;
+
+    border-radius: 8px;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   MAIN CONTAINER
+========================================================= */
+
+.edit-container {
+    width: min(900px, calc(100% - 40px));
+
+    margin: 0 auto;
+
+    padding: 38px 0 60px;
+}
+
+
+/* =========================================================
+   PAGE HEADING
+========================================================= */
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.heading-small {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #2e7d32;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+}
+
+.page-heading h1 {
+    color: #173b20;
+
+    font-size: 29px;
+    font-weight: 700;
+
+    margin-bottom: 5px;
+}
+
+.page-heading p {
+    color: #738078;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   ALERT
+========================================================= */
+
+.alert-message {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 13px 16px;
+
+    margin-bottom: 20px;
+
+    border-radius: 9px;
+
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.alert-error {
+    background: #fff0f0;
+
+    border: 1px solid #f1cccc;
+
+    color: #b32626;
+}
+
+.alert-message i {
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   EDIT CARD
+========================================================= */
+
+.edit-card {
+    background: #ffffff;
+
+    border: 1px solid #e5ece7;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 18px rgba(27, 94, 32, 0.05);
+}
+
+
+/* =========================================================
+   CARD HEADER
+========================================================= */
+
+.card-header {
+    padding: 22px 26px;
+
+    border-bottom: 1px solid #edf1ee;
+
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+}
+
+.card-title-icon {
+    width: 42px;
+    height: 42px;
+
+    flex: 0 0 42px;
+
+    border-radius: 10px;
+
+    background: #e8f5e9;
+
+    color: #2e7d32;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 19px;
+}
+
+.card-header h2 {
+    color: #1e3925;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    margin-bottom: 2px;
+}
+
+.card-header p {
+    color: #8a958d;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.edit-card form {
+    padding: 28px;
+}
+
+
+/* =========================================================
+   IMAGE SECTION
+========================================================= */
+
+.image-section {
+    display: flex;
+    align-items: center;
+
+    gap: 24px;
+
+    padding: 20px;
+
+    margin-bottom: 28px;
+
+    background: #f8fbf8;
+
+    border: 1px solid #e7eee9;
+
+    border-radius: 12px;
+}
+
+
+.image-preview-wrapper {
+    width: 115px;
+    height: 115px;
+
+    flex: 0 0 115px;
+
+    border-radius: 50%;
+
+    padding: 5px;
+
+    background: #ffffff;
+
+    border: 1px solid #dce9df;
+
+    box-shadow: 0 4px 15px rgba(27, 94, 32, 0.08);
+}
+
+
+.profile-preview {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+}
+
+
+.image-controls {
+    min-width: 0;
+}
+
+.image-controls h3 {
+    color: #304237;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    margin-bottom: 5px;
+}
+
+.image-controls p {
+    color: #8a958d;
+
+    font-size: 11px;
+
+    margin-bottom: 13px;
+}
+
+
+.upload-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 9px 14px;
+
+    background: #2e7d32;
+
+    color: #ffffff;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.2s ease;
+}
+
+.upload-btn:hover {
+    background: #1b5e20;
+}
+
+
+.file-name {
+    display: block;
+
+    margin-top: 8px;
+
+    color: #7d8980;
+
+    font-size: 10px;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   FORM GROUP
+========================================================= */
+
+.form-group {
+    margin-bottom: 21px;
+}
+
+.form-group label {
+    display: flex;
+    align-items: center;
+
+    gap: 7px;
+
+    margin-bottom: 8px;
+
+    color: #34443a;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.form-group label i {
+    color: #2e7d32;
+
+    font-size: 14px;
+}
+
+
+.form-group input {
+    width: 100%;
+
+    height: 46px;
+
+    padding: 0 14px;
+
+    border: 1px solid #dce5df;
+
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    color: #34443a;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 12px;
+
+    outline: none;
+
+    transition: 0.2s ease;
+}
+
+.form-group input:focus {
+    border-color: #66a96b;
+
+    box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.08);
+}
+
+
+.form-group input::placeholder {
+    color: #a7afa9;
+}
+
+
+.form-group small {
+    display: block;
+
+    margin-top: 6px;
+
+    color: #929b95;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   READ ONLY
+========================================================= */
+
+.form-group input.readonly-input {
+    background: #f5f7f5;
+
+    color: #78837c;
+
+    cursor: not-allowed;
+}
+
+.form-group input.readonly-input:focus {
+    border-color: #dce5df;
+
+    box-shadow: none;
+}
+
+
+/* =========================================================
+   FORM ACTIONS
+========================================================= */
+
+.form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    padding-top: 8px;
+
+    margin-top: 5px;
+
+    border-top: 1px solid #edf1ee;
+}
+
+
+.cancel-btn,
+.save-btn {
+    min-height: 42px;
+
+    padding: 0 18px;
+
+    border-radius: 8px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+.cancel-btn {
+    background: #ffffff;
+
+    color: #69766e;
+
+    border: 1px solid #dce5df;
+}
+
+.cancel-btn:hover {
+    background: #f4f7f5;
+
+    color: #34443a;
+}
+
+
+.save-btn {
+    background: #2e7d32;
+
+    color: #ffffff;
+
+    border: 1px solid #2e7d32;
+}
+
+.save-btn:hover {
+    background: #1b5e20;
+
+    border-color: #1b5e20;
+}
+
+
+/* =========================================================
+   SECURITY NOTE
+========================================================= */
+
+.security-note {
+    margin-top: 20px;
+
+    padding: 17px 20px;
+
+    background: #f7fbf8;
+
+    border: 1px solid #e1ebe3;
+
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+}
+
+
+.security-icon {
+    width: 40px;
+    height: 40px;
+
+    flex: 0 0 40px;
+
+    border-radius: 10px;
+
+    background: #e8f5e9;
+
+    color: #2e7d32;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+}
+
+
+.security-note > div:nth-child(2) {
+    flex: 1;
+
+    min-width: 0;
+}
+
+.security-note strong {
+    display: block;
+
+    color: #31523a;
+
+    font-size: 12px;
+
+    margin-bottom: 3px;
+}
+
+.security-note p {
+    color: #7e8982;
+
+    font-size: 10px;
+
+    line-height: 1.5;
+}
+
+
+.security-note > a {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 5px;
+
+    color: #2e7d32;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+.security-note > a:hover {
+    color: #1b5e20;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .profile-topbar {
+        padding: 0 18px;
+    }
+
+    .topbar-role {
+        display: none;
+    }
+
+    .topbar-title {
+        font-size: 15px;
+    }
+
+    .edit-container {
+        width: min(100% - 24px, 600px);
+
+        padding-top: 25px;
+    }
+
+    .page-heading h1 {
+        font-size: 25px;
+    }
+
+    .card-header {
+        padding: 19px;
+    }
+
+    .edit-card form {
+        padding: 20px;
+    }
+
+    .image-section {
+        padding: 16px;
+
+        gap: 18px;
+    }
+
+}
+
+
+@media (max-width: 520px) {
+
+    .profile-topbar {
+        min-height: 62px;
+    }
+
+    .back-btn span {
+        display: none;
+    }
+
+    .topbar-title {
+        font-size: 14px;
+    }
+
+    .image-section {
+        flex-direction: column;
+
+        align-items: center;
+
+        text-align: center;
+    }
+
+    .image-controls {
+        width: 100%;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .cancel-btn,
+    .save-btn {
+        width: 100%;
+    }
+
+    .security-note {
+        align-items: flex-start;
+
+        flex-wrap: wrap;
+    }
+
+    .security-note > a {
+        width: 100%;
+
+        padding-left: 53px;
+    }
+
+}
+
+
+@media (max-width: 380px) {
+
+    .edit-card form {
+        padding: 16px;
+    }
+
+    .card-header {
+        padding: 16px;
+    }
+
+    .image-preview-wrapper {
+        width: 100px;
+        height: 100px;
+
+        flex-basis: 100px;
+    }
+
+}

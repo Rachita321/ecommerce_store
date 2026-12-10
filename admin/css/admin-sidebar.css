@@ -1,0 +1,341 @@
+/* =========================================================
+   GLOWCARE ADMIN — SIDEBAR
+========================================================= */
+
+:root {
+    --sidebar-width:        260px;
+    --sidebar-width-mini:   76px;
+
+    --sb-green:             #2e7d32;
+    --sb-green-dark:        #1b5e20;
+    --sb-green-deep:        #14532d;
+    --sb-green-tint:        #eef4ee;
+
+    --sb-text:              #3d4a40;
+    --sb-text-muted:        #8c9990;
+    --sb-border:            #e5ebe7;
+
+    --sb-bg:                #ffffff;
+}
+
+
+/* =========================================================
+   BASE
+========================================================= */
+
+.admin-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: var(--sidebar-width);
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    background: var(--sb-bg);
+
+    border-right: 1px solid var(--sb-border);
+
+    z-index: 1000;
+
+    transition: transform 0.3s ease;
+
+    font-family: 'Inter', 'Poppins', -apple-system, sans-serif;
+}
+
+
+/* =========================================================
+   BRAND
+========================================================= */
+
+.admin-sidebar-brand {
+    height: 80px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 22px;
+
+    border-bottom: 1px solid var(--sb-border);
+}
+
+.admin-brand-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    text-decoration: none;
+    width: 100%;
+}
+
+.admin-brand-logo {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: var(--sb-green-tint);
+
+    overflow: hidden;
+}
+
+.admin-brand-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.admin-brand-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.admin-brand-text strong {
+    color: var(--sb-green-deep);
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.admin-brand-text small {
+    margin-top: 3px;
+
+    color: var(--sb-text-muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+
+/* =========================================================
+   NAV
+========================================================= */
+
+.admin-sidebar-nav {
+    flex: 1;
+    overflow-y: auto;
+
+    padding: 16px 14px 20px;
+
+    scrollbar-width: thin;
+}
+
+.admin-sidebar-nav::-webkit-scrollbar {
+    width: 5px;
+}
+
+.admin-sidebar-nav::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.admin-sidebar-nav::-webkit-scrollbar-thumb {
+    background: #d8e2da;
+    border-radius: 20px;
+}
+
+
+/* Section */
+
+.admin-nav-section {
+    margin-bottom: 6px;
+}
+
+.admin-nav-section-title {
+    padding: 14px 12px 8px;
+
+    color: var(--sb-text-muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+
+/* Link */
+
+.admin-nav-link {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    min-height: 42px;
+
+    padding: 10px 12px;
+    margin-bottom: 2px;
+
+    border-radius: 8px;
+
+    color: var(--sb-text);
+    font-size: 13px;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    transition:
+        background 0.15s ease,
+        color 0.15s ease;
+}
+
+.admin-nav-link i {
+    font-size: 16px;
+    width: 20px;
+    text-align: center;
+    flex-shrink: 0;
+
+    color: var(--sb-text-muted);
+
+    transition: color 0.15s ease;
+}
+
+.admin-nav-link span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+/* Hover */
+
+.admin-nav-link:hover {
+    background: var(--sb-green-tint);
+    color: var(--sb-green-dark);
+}
+
+.admin-nav-link:hover i {
+    color: var(--sb-green);
+}
+
+
+/* Active */
+
+.admin-nav-link.active {
+    background: var(--sb-green-tint);
+    color: var(--sb-green-dark);
+    font-weight: 600;
+}
+
+.admin-nav-link.active i {
+    color: var(--sb-green-dark);
+}
+
+.admin-nav-link.active::before {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    top: 8px;
+    bottom: 8px;
+
+    width: 3px;
+
+    background: var(--sb-green);
+    border-radius: 0 5px 5px 0;
+}
+
+
+/* =========================================================
+   LOGOUT
+========================================================= */
+
+.admin-sidebar-footer {
+    flex-shrink: 0;
+
+    padding: 14px;
+
+    border-top: 1px solid var(--sb-border);
+}
+
+.admin-logout-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 11px 12px;
+
+    border-radius: 8px;
+
+    background: #fff4f4;
+    color: #c43d3d;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition:
+        background 0.15s ease,
+        color 0.15s ease;
+}
+
+.admin-logout-link i {
+    width: 20px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.admin-logout-link:hover {
+    background: #c43d3d;
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   OVERLAY (mobile)
+========================================================= */
+
+.admin-sidebar-overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.4);
+
+    opacity: 0;
+    visibility: hidden;
+
+    z-index: 999;
+
+    transition:
+        opacity 0.25s ease,
+        visibility 0.25s ease;
+}
+
+.admin-sidebar-overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .admin-sidebar {
+        transform: translateX(-100%);
+    }
+
+    .admin-sidebar.show {
+        transform: translateX(0);
+
+        box-shadow:
+            8px 0 30px rgba(0, 0, 0, 0.12);
+    }
+}

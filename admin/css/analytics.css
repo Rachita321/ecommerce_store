@@ -1,0 +1,328 @@
+/* =========================================================
+   GLOWCARE ADMIN - SALES ANALYTICS
+========================================================= */
+
+.analytics-page {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.analytics-page .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.analytics-page .page-header h1 {
+    margin: 0 0 6px;
+    color: #245c3a;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.analytics-page .page-header h1 i {
+    margin-right: 8px;
+}
+
+.analytics-page .page-header p {
+    margin: 0;
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   STATISTICS CARDS
+========================================================= */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    border: 1px solid #e8eee9;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.09);
+}
+
+
+/* =========================================================
+   CARD ICON
+========================================================= */
+
+.card-icon {
+    width: 55px;
+    height: 55px;
+
+    min-width: 55px;
+
+    border-radius: 13px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #eaf6ee;
+
+    color: #2e7d4f;
+
+    font-size: 24px;
+}
+
+
+/* =========================================================
+   CARD TEXT
+========================================================= */
+
+.card h3 {
+    margin: 0 0 7px;
+
+    color: #777;
+
+    font-size: 13px;
+
+    font-weight: 500;
+}
+
+.card h2 {
+    margin: 0;
+
+    color: #222;
+
+    font-size: 23px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   DIFFERENT CARD ICON BACKGROUNDS
+========================================================= */
+
+.revenue-card .card-icon {
+    background: #e8f7ed;
+    color: #25804a;
+}
+
+.orders-card .card-icon {
+    background: #eef5ff;
+    color: #3c70b8;
+}
+
+.products-card .card-icon {
+    background: #fff6df;
+    color: #c48a1b;
+}
+
+.customers-card .card-icon {
+    background: #f3edff;
+    color: #7653b5;
+}
+
+
+/* =========================================================
+   CHART BOX
+========================================================= */
+
+.chart-box {
+    background: #ffffff;
+
+    border-radius: 15px;
+
+    padding: 25px;
+
+    border: 1px solid #e8eee9;
+
+    box-shadow:
+        0 5px 18px rgba(0, 0, 0, 0.06);
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================================================
+   CHART HEADER
+========================================================= */
+
+.chart-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+}
+
+.chart-header h2 {
+    margin: 0 0 5px;
+
+    color: #245c3a;
+
+    font-size: 20px;
+
+    font-weight: 700;
+}
+
+.chart-header p {
+    margin: 0;
+
+    color: #888;
+
+    font-size: 13px;
+}
+
+.chart-header > i {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: #eaf6ee;
+
+    color: #2e7d4f;
+
+    font-size: 20px;
+}
+
+
+/* =========================================================
+   CHART CONTAINER
+========================================================= */
+
+.chart-container {
+    position: relative;
+
+    width: 100%;
+
+    height: 380px;
+}
+
+
+/* =========================================================
+   CANVAS
+========================================================= */
+
+#salesChart {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .analytics-page .page-header {
+        align-items: flex-start;
+    }
+
+    .analytics-page .page-header h1 {
+        font-size: 24px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .chart-box {
+        padding: 18px;
+    }
+
+    .chart-container {
+        height: 300px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .analytics-page .page-header h1 {
+        font-size: 21px;
+    }
+
+    .analytics-page .page-header p {
+        font-size: 12px;
+    }
+
+    .card-icon {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+
+        font-size: 20px;
+    }
+
+    .card h2 {
+        font-size: 20px;
+    }
+
+    .chart-header h2 {
+        font-size: 17px;
+    }
+
+    .chart-header p {
+        font-size: 11px;
+    }
+
+    .chart-container {
+        height: 260px;
+    }
+
+}

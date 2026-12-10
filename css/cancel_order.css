@@ -1,0 +1,163 @@
+/* =========================================================
+   GLOWCARE — CANCEL ORDER PAGE
+========================================================= */
+
+body {
+    background: #f6fbf6;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #333;
+}
+
+.cancel-container {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.cancel-card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.cancel-card h1 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.cancel-card > p {
+    color: #666;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.order-info {
+    background: #f1f8f1;
+    padding: 20px 24px;
+    border-radius: 12px;
+    margin: 25px 0;
+    border-left: 4px solid #2e7d32;
+}
+
+.order-info p {
+    margin: 8px 0;
+    font-size: 15px;
+    color: #444;
+}
+
+.order-info strong {
+    color: #2e7d32;
+    margin-right: 6px;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-size: 15px;
+}
+
+textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d5d5d5;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    min-height: 120px;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 15px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #2e7d32;
+    box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.12);
+}
+
+.cancel-submit {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #d32f2f;
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.1s ease;
+    margin-top: 10px;
+}
+
+.cancel-submit:hover {
+    background: #b71c1c;
+    transform: translateY(-1px);
+}
+
+.cancel-submit:active {
+    transform: translateY(0);
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #2e7d32;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.2s ease;
+}
+
+.back-link:hover {
+    color: #1b5e20;
+    text-decoration: underline;
+}
+
+.error-message {
+    background: #ffebee;
+    color: #c62828;
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border-left: 4px solid #c62828;
+    font-weight: 500;
+}
+
+.char-counter {
+    text-align: right;
+    font-size: 13px;
+    color: #888;
+    margin-top: -5px;
+    margin-bottom: 18px;
+    transition: color 0.2s ease;
+}
+
+.char-counter.warn {
+    color: #d97706;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .cancel-container {
+        margin: 30px auto;
+        padding: 12px;
+    }
+
+    .cancel-card {
+        padding: 22px;
+        border-radius: 14px;
+    }
+
+    .cancel-card h1 {
+        font-size: 22px;
+    }
+
+    .order-info {
+        padding: 16px;
+    }
+}

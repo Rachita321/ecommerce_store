@@ -1,0 +1,923 @@
+@import url("variables.css");
+@import url("navbar.css");
+@import url("hero.css");
+@import url("categories.css");
+@import url("products.css");
+@import url("features.css");
+@import url("newsletter.css");
+@import url("footer.css");
+@import url("responsive.css");
+
+/* =====================================================
+   GLOWCARE MOBILE NAVIGATION FIX
+===================================================== */
+
+@media (max-width: 768px) {
+
+    /* Prevent horizontal scrolling */
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* Navbar */
+    .navbar,
+    .nav-container,
+    header {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Main navigation links */
+    .nav-links {
+        display: none !important;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+
+        width: 100%;
+
+        background: #2e7d32;
+
+        padding: 20px 18px;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 10px;
+
+        z-index: 9999;
+
+        box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+    }
+
+    /* When menu is opened */
+    .nav-links.active {
+        display: flex !important;
+    }
+
+    /* Navigation links */
+    .nav-links a {
+        width: 100%;
+        text-align: center;
+
+        padding: 12px 10px;
+
+        font-size: 17px;
+
+        color: #fff;
+
+        text-decoration: none;
+
+        border-radius: 10px;
+
+        transition: 0.25s ease;
+    }
+
+    .nav-links a:hover {
+        background: rgba(255,255,255,0.12);
+    }
+
+
+    /* =================================================
+       HAMBURGER
+    ================================================= */
+
+    .menu-toggle {
+        display: flex !important;
+
+        width: 44px;
+        height: 44px;
+
+        align-items: center;
+        justify-content: center;
+
+        border: none;
+
+        background: transparent;
+
+        color: #fff;
+
+        font-size: 27px;
+
+        cursor: pointer;
+
+        z-index: 10000;
+    }
+
+
+    /* =================================================
+       HERO SECTION
+    ================================================= */
+
+    .hero,
+    .hero-section {
+        width: 100%;
+        min-height: 500px;
+
+        overflow: hidden;
+    }
+
+    .hero-content {
+        width: 100%;
+
+        padding: 50px 20px;
+
+        text-align: center;
+    }
+
+
+    .hero-content h1 {
+        font-size: 34px;
+        line-height: 1.2;
+    }
+
+
+    .hero-content p {
+        font-size: 17px;
+        line-height: 1.7;
+
+        max-width: 100%;
+    }
+
+
+    /* =================================================
+       CART / BUY LATER
+    ================================================= */
+
+    .cart-btn,
+    .buy-later-btn,
+    .cart-button,
+    .wishlist-button {
+        width: 90%;
+
+        max-width: 360px;
+
+        margin: 8px auto;
+
+        padding: 13px 18px;
+
+        border-radius: 12px;
+    }
+
+
+    /* =================================================
+       ACCOUNT BUTTON
+    ================================================= */
+
+    .account-btn,
+    .profile-btn,
+    .user-menu {
+        max-width: 240px;
+
+        margin: 10px auto;
+    }
+
+
+    /* =================================================
+       ADMIN BUTTON
+    ================================================= */
+
+    .admin-btn {
+        width: 90%;
+
+        max-width: 360px;
+
+        margin: 10px auto;
+
+        padding: 13px;
+
+        border-radius: 12px;
+    }
+
+}
+
+
+/* =====================================================
+   DESKTOP
+===================================================== */
+
+@media (min-width: 769px) {
+
+    .menu-toggle {
+        display: none !important;
+    }
+
+    .nav-links {
+        display: flex !important;
+    }
+
+}
+
+/* =========================================================
+   BEST SELLERS - SECTION HEADER FIX
+========================================================= */
+
+.best-sellers {
+    width: 100%;
+    padding: 65px 0 85px;
+    background: #f8faf8;
+    overflow: hidden;
+}
+
+.best-sellers .best-container {
+    width: 100%;
+    max-width: 1450px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.best-sellers .section-header {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    margin: 0 auto 42px;
+    padding: 0;
+}
+
+
+/* Main heading */
+
+.best-sellers .section-header h2 {
+    width: 100%;
+
+    margin: 0 0 12px;
+
+    padding: 0;
+
+    text-align: center !important;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 48px;
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    color: #216b2b;
+}
+
+
+/* Subtitle */
+
+.best-sellers .section-header .section-subtitle {
+    width: 100%;
+
+    display: block;
+
+    margin: 0 auto;
+
+    padding: 0;
+
+    text-align: center !important;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 18px;
+    font-weight: 400;
+
+    line-height: 1.6;
+
+    color: #66756a;
+}
+
+
+/* =========================================================
+   PRODUCT GRID
+========================================================= */
+
+.best-sellers .product-container {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 28px;
+
+    margin: 0;
+    padding: 0;
+
+    align-items: stretch;
+}
+
+
+/* =========================================================
+   PRODUCT CARD
+========================================================= */
+
+.best-sellers .product-card {
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    background: #ffffff;
+
+    border: 1px solid #e2ebe3;
+
+    border-radius: 22px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 8px 25px rgba(35, 80, 42, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.best-sellers .product-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 16px 35px rgba(35, 80, 42, 0.14);
+}
+
+
+/* =========================================================
+   PRODUCT IMAGE
+========================================================= */
+
+.best-sellers .product-image-box {
+    width: 100%;
+    height: 265px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+
+    background: #f2f7f3;
+
+    overflow: hidden;
+}
+
+
+.best-sellers .product-image-box .product-image {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    display: block;
+
+    transition: transform 0.35s ease;
+}
+
+
+.best-sellers .product-card:hover
+.product-image-box .product-image {
+    transform: scale(1.05);
+}
+
+
+/* =========================================================
+   WISHLIST
+========================================================= */
+
+.best-sellers .wishlist {
+    position: absolute;
+
+    top: 18px;
+    right: 18px;
+
+    z-index: 10;
+
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    color: #e53935;
+
+    text-decoration: none;
+
+    font-size: 21px;
+
+    box-shadow:
+        0 5px 18px rgba(0, 0, 0, 0.10);
+
+    transition: 0.25s ease;
+}
+
+
+.best-sellers .wishlist:hover {
+    transform: scale(1.08);
+}
+
+
+.best-sellers .wishlist i {
+    color: #e53935;
+}
+
+
+/* =========================================================
+   PRODUCT INFORMATION
+========================================================= */
+
+.best-sellers .product-info {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 22px 22px 24px;
+
+    background: #ffffff;
+}
+
+
+/* Product name */
+
+.best-sellers .product-info h3 {
+    margin: 0 0 8px;
+
+    padding: 0;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 22px;
+    font-weight: 600;
+
+    line-height: 1.35;
+
+    color: #42566b;
+
+    text-align: left;
+
+    min-height: 30px;
+}
+
+
+/* Price */
+
+.best-sellers .product-info .price {
+    margin: 0 0 20px;
+
+    padding: 0;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 17px;
+    font-weight: 500;
+
+    line-height: 1.5;
+
+    color: #5d6b72;
+
+    text-align: left;
+}
+
+
+/* =========================================================
+   VIEW PRODUCT BUTTON
+========================================================= */
+
+.best-sellers .product-info .view-btn {
+    width: 100%;
+
+    min-height: 50px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-top: auto;
+
+    padding: 12px 18px;
+
+    border-radius: 12px;
+
+    background: #278d3d;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    transition: 0.25s ease;
+}
+
+
+.best-sellers .product-info .view-btn:hover {
+    background: #216f31;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 6px 15px rgba(39, 141, 61, 0.25);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 992px) {
+
+    .best-sellers {
+        padding: 55px 0 70px;
+    }
+
+    .best-sellers .section-header {
+        margin-bottom: 35px;
+    }
+
+    .best-sellers .section-header h2 {
+        font-size: 40px;
+    }
+
+    .best-sellers .section-header .section-subtitle {
+        font-size: 17px;
+    }
+
+    .best-sellers .product-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .best-sellers {
+        padding: 45px 0 60px;
+    }
+
+    .best-sellers .best-container {
+        padding: 0 16px;
+    }
+
+    .best-sellers .section-header {
+        margin-bottom: 30px;
+    }
+
+    .best-sellers .section-header h2 {
+        font-size: 32px;
+    }
+
+    .best-sellers .section-header .section-subtitle {
+        max-width: 340px;
+
+        font-size: 15px;
+
+        line-height: 1.6;
+    }
+
+    .best-sellers .product-container {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+    .best-sellers .product-image-box {
+        height: 245px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .best-sellers .section-header h2 {
+        font-size: 29px;
+    }
+
+    .best-sellers .section-header .section-subtitle {
+        font-size: 14px;
+    }
+
+}
+
+
+/* =========================================================
+   LARGE LAPTOP
+========================================================= */
+
+@media (max-width: 1200px) {
+
+    .best-container {
+        max-width: 1150px;
+        padding: 0 25px;
+    }
+
+    .best-sellers .product-container {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+
+        gap: 20px;
+    }
+
+    .best-sellers .product-image-box {
+        height: 230px;
+    }
+
+    .best-sellers .product-info {
+        padding: 20px 18px 22px;
+    }
+
+    .best-sellers .product-info h3 {
+        font-size: 20px;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 992px) {
+
+    .best-sellers {
+        padding: 65px 0 80px;
+    }
+
+    .best-sellers .section-header {
+        margin-bottom: 40px;
+    }
+
+    .best-sellers .section-header h2 {
+        font-size: 40px;
+    }
+
+    .best-sellers .product-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 24px;
+    }
+
+    .best-sellers .product-image-box {
+        height: 260px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .best-sellers {
+        padding: 50px 0 65px;
+    }
+
+    .best-container {
+        padding: 0 16px;
+    }
+
+    .best-sellers .section-header {
+        margin-bottom: 30px;
+    }
+
+    .best-sellers .section-header h2 {
+        font-size: 32px;
+    }
+
+    .best-sellers .section-subtitle {
+        font-size: 15px;
+    }
+
+    .best-sellers .product-container {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+    .best-sellers .product-image-box {
+        height: 250px;
+    }
+
+    .best-sellers .product-info {
+        padding: 20px;
+    }
+
+    .best-sellers .product-info h3 {
+        font-size: 20px;
+    }
+
+    .best-sellers .product-info .price {
+        font-size: 17px;
+    }
+
+    .best-sellers .wishlist {
+        width: 44px;
+        height: 44px;
+
+        top: 14px;
+        right: 14px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .best-sellers .section-header h2 {
+        font-size: 28px;
+    }
+
+    .best-sellers .product-image-box {
+        height: 220px;
+    }
+
+    .best-sellers .product-info h3 {
+        font-size: 18px;
+    }
+
+}
+
+/* =========================================================
+   DISCOUNT BADGE
+   Position: TOP-LEFT INSIDE PRODUCT IMAGE
+   ========================================================= */
+
+.best-sellers .product-image-box {
+    position: relative;
+}
+
+.best-sellers .discount-badge {
+    position: absolute;
+
+    top: 14px;
+    left: 14px;
+
+    z-index: 20;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: auto;
+    min-width: 70px;
+    height: 30px;
+
+    padding: 0 10px;
+
+    background: #1b5e20;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 7px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+
+    line-height: 1;
+    letter-spacing: 0.2px;
+
+    white-space: nowrap;
+
+    box-shadow: 0 4px 10px rgba(27, 94, 32, 0.18);
+}
+
+
+/* =========================================================
+   GLOWCARE PREMIUM PRICE DISPLAY
+   ========================================================= */
+
+.best-sellers .product-price-box {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 9px;
+
+    margin-top: 15px;
+    margin-bottom: 20px;
+
+    min-height: 34px;
+}
+
+
+/* ---------------------------------------------------------
+   CURRENT / DISCOUNTED PRICE
+   --------------------------------------------------------- */
+
+.best-sellers .product-price-box .discounted-price {
+    color: #1b5e20;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 21px;
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    letter-spacing: -0.2px;
+
+    white-space: nowrap;
+}
+
+
+/* ---------------------------------------------------------
+   ORIGINAL PRICE
+   --------------------------------------------------------- */
+
+.best-sellers .product-price-box .old-price {
+    position: relative;
+
+    color: #8b8f8b;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 14px;
+    font-weight: 400;
+
+    line-height: 1.2;
+
+    text-decoration: line-through;
+    text-decoration-thickness: 1.5px;
+    text-decoration-color: #9a9a9a;
+
+    white-space: nowrap;
+}
+
+
+/* ---------------------------------------------------------
+   OPTIONAL NORMAL PRICE
+   For products without discount
+   --------------------------------------------------------- */
+
+.best-sellers .product-price-box .price {
+    color: #35546d;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 19px;
+    font-weight: 600;
+
+    line-height: 1.2;
+
+    white-space: nowrap;
+}
+
+
+/* ---------------------------------------------------------
+   MOBILE
+   --------------------------------------------------------- */
+
+@media (max-width: 600px) {
+
+    .best-sellers .product-price-box {
+        gap: 8px;
+
+        margin-top: 13px;
+        margin-bottom: 18px;
+    }
+
+    .best-sellers .product-price-box .discounted-price {
+        font-size: 20px;
+    }
+
+    .best-sellers .product-price-box .old-price {
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,38 @@
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Uploaded files and temporary data
+/uploads/
+/cache/
+*.log
+*.tmp
+
+# IDE settings
+.vscode/
+.idea/
+
+# Windows and Mac files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private database configuration
+/php/db.php
+
+# Private eSewa configuration
+/payments/config.php
+
+# Google credentials
+config/google_credentials.json
+
+# Authentication tokens
+token.json
+*.pem
+.env

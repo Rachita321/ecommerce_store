@@ -1,0 +1,1794 @@
+/* =========================================================
+   GLOWCARE ADMIN SETTINGS
+   Complete Settings Page CSS
+   ========================================================= */
+
+
+/* =========================================================
+   ROOT VARIABLES
+   ========================================================= */
+
+:root {
+    --settings-green: #1b5e20;
+    --settings-green-dark: #14532d;
+    --settings-green-main: #2e7d32;
+    --settings-green-light: #eaf6ed;
+    --settings-green-soft: #f4faf5;
+
+    --settings-text: #1f2937;
+    --settings-heading: #17201a;
+    --settings-muted: #6b7280;
+
+    --settings-border: #e5e7eb;
+    --settings-border-light: #edf1ee;
+
+    --settings-bg: #f6f8f6;
+    --settings-white: #ffffff;
+
+    --settings-danger: #dc2626;
+    --settings-danger-bg: #fef2f2;
+
+    --settings-success: #15803d;
+    --settings-success-bg: #f0fdf4;
+
+    --settings-shadow:
+        0 8px 30px rgba(20, 83, 45, 0.07);
+
+    --settings-shadow-hover:
+        0 14px 38px rgba(20, 83, 45, 0.11);
+
+    --settings-radius: 18px;
+    --settings-input-radius: 11px;
+
+    --sidebar-width: 260px;
+    --sidebar-collapsed-width: 72px;
+}
+
+
+/* =========================================================
+   GLOBAL BOX SIZING
+   ========================================================= */
+
+.admin-page,
+.admin-page *,
+.gc-main-content,
+.gc-main-content * {
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+   IMPORTANT:
+   Sidebar is 260px wide.
+   DO NOT put margin-left on .admin-page.
+   ========================================================= */
+
+.gc-main-content {
+    width: calc(100% - var(--sidebar-width));
+    min-height: 100vh;
+
+    margin-left: var(--sidebar-width);
+
+    padding: 30px 34px 60px;
+
+    background: var(--settings-bg);
+
+    box-sizing: border-box;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   ADMIN PAGE WRAPPER
+   ========================================================= */
+
+.admin-page {
+    width: 100%;
+    max-width: 1400px;
+
+    margin: 0 auto;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   SETTINGS HEADER
+   ========================================================= */
+
+.settings-header {
+    width: 100%;
+
+    margin: 0 0 24px;
+    padding: 0;
+}
+
+
+/* =========================================================
+   TITLE ROW
+   ========================================================= */
+
+.settings-title-row {
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+
+    min-width: 0;
+}
+
+
+/* =========================================================
+   SETTINGS HEADER ICON
+   ========================================================= */
+
+.settings-icon {
+    width: 54px;
+    height: 54px;
+
+    flex: 0 0 54px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 15px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--settings-green),
+            var(--settings-green-main)
+        );
+
+    color: #ffffff;
+
+    font-size: 21px;
+
+    box-shadow:
+        0 8px 18px rgba(27, 94, 32, 0.18);
+}
+
+
+/* =========================================================
+   PAGE TITLE
+   ========================================================= */
+
+.settings-header h1 {
+    margin: 0;
+
+    color: var(--settings-heading);
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 28px;
+    font-weight: 700;
+
+    line-height: 1.25;
+
+    letter-spacing: -0.4px;
+}
+
+
+/* =========================================================
+   PAGE SUBTITLE
+   ========================================================= */
+
+.settings-header p {
+    margin: 5px 0 0;
+
+    color: var(--settings-muted);
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   ALERTS
+   ========================================================= */
+
+.settings-alert {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    margin: 0 0 22px;
+    padding: 14px 16px;
+
+    border-radius: 12px;
+
+    border: 1px solid transparent;
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 14px;
+
+    transition:
+        opacity 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+.settings-alert > i {
+    flex: 0 0 auto;
+
+    font-size: 18px;
+}
+
+
+.settings-alert span {
+    flex: 1;
+
+    min-width: 0;
+
+    line-height: 1.5;
+}
+
+
+.settings-alert-success {
+    color: var(--settings-success);
+
+    background: var(--settings-success-bg);
+
+    border-color: #bbf7d0;
+}
+
+
+.settings-alert-error {
+    color: var(--settings-danger);
+
+    background: var(--settings-danger-bg);
+
+    border-color: #fecaca;
+}
+
+
+/* =========================================================
+   ALERT CLOSE BUTTON
+   ========================================================= */
+
+.alert-close {
+    width: 30px;
+    height: 30px;
+
+    flex: 0 0 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: 0;
+    border-radius: 8px;
+
+    background: transparent;
+
+    color: currentColor;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.alert-close:hover {
+    background: rgba(0, 0, 0, 0.06);
+
+    transform: scale(1.05);
+}
+
+
+/* =========================================================
+   SETTINGS CARD
+   ========================================================= */
+
+.settings-card {
+    width: 100%;
+
+    margin: 0 0 24px;
+    padding: 26px;
+
+    background: var(--settings-white);
+
+    border: 1px solid var(--settings-border-light);
+
+    border-radius: var(--settings-radius);
+
+    box-shadow: var(--settings-shadow);
+
+    overflow: hidden;
+
+    transition:
+        box-shadow 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+.settings-card:hover {
+    box-shadow: var(--settings-shadow-hover);
+}
+
+
+/* =========================================================
+   SETTINGS CARD HEADER
+   ========================================================= */
+
+.settings-card-header {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 14px;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================================
+   CARD ICON
+   ========================================================= */
+
+.card-icon {
+    width: 44px;
+    height: 44px;
+
+    flex: 0 0 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: var(--settings-green-light);
+
+    color: var(--settings-green);
+
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   CARD HEADER TEXT
+   ========================================================= */
+
+.settings-card-header > div:last-child {
+    min-width: 0;
+}
+
+
+.settings-card-header h2 {
+    margin: 1px 0 4px;
+
+    color: var(--settings-heading);
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 18px;
+    font-weight: 700;
+
+    line-height: 1.35;
+}
+
+
+.settings-card-header p {
+    margin: 0;
+
+    color: var(--settings-muted);
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   SETTINGS GRID
+   ========================================================= */
+
+.settings-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px 22px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   FULL WIDTH FIELD
+   ========================================================= */
+
+.settings-grid .full-width {
+    grid-column: 1 / -1;
+}
+
+
+/* =========================================================
+   FORM GROUP
+   ========================================================= */
+
+.form-group {
+    width: 100%;
+    min-width: 0;
+}
+
+
+.form-group label {
+    display: block;
+
+    margin: 0 0 8px;
+
+    color: var(--settings-text);
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    line-height: 1.4;
+}
+
+
+.form-group label span {
+    color: var(--settings-danger);
+
+    margin-left: 2px;
+}
+
+
+/* =========================================================
+   INPUT WITH ICON
+   ========================================================= */
+
+.input-icon {
+    position: relative;
+
+    width: 100%;
+}
+
+
+.input-icon > i {
+    position: absolute;
+
+    top: 50%;
+    left: 14px;
+
+    transform: translateY(-50%);
+
+    z-index: 2;
+
+    color: #7a8580;
+
+    font-size: 14px;
+
+    pointer-events: none;
+}
+
+
+.input-icon input {
+    width: 100%;
+    height: 46px;
+
+    padding: 0 14px 0 42px;
+
+    border: 1px solid var(--settings-border);
+
+    border-radius: var(--settings-input-radius);
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: var(--settings-text);
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 13px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+.input-icon input:hover {
+    border-color: #cfd8d1;
+}
+
+
+.input-icon input:focus {
+    border-color: var(--settings-green-main);
+
+    background: #ffffff;
+
+    box-shadow:
+        0 0 0 3px rgba(46, 125, 50, 0.10);
+}
+
+
+.input-icon input::placeholder {
+    color: #a0aaa4;
+}
+
+
+/* =========================================================
+   TEXTAREA
+   ========================================================= */
+
+.input-icon.textarea-icon {
+    position: relative;
+}
+
+
+.input-icon.textarea-icon > i {
+    top: 18px;
+
+    transform: none;
+}
+
+
+.input-icon textarea {
+    width: 100%;
+
+    min-height: 100px;
+
+    resize: vertical;
+
+    padding: 13px 14px 13px 42px;
+
+    border: 1px solid var(--settings-border);
+
+    border-radius: var(--settings-input-radius);
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: var(--settings-text);
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.input-icon textarea:hover {
+    border-color: #cfd8d1;
+}
+
+
+.input-icon textarea:focus {
+    border-color: var(--settings-green-main);
+
+    box-shadow:
+        0 0 0 3px rgba(46, 125, 50, 0.10);
+}
+
+
+.input-icon textarea::placeholder {
+    color: #a0aaa4;
+}
+
+
+/* =========================================================
+   NORMAL TEXTAREA
+   ========================================================= */
+
+.form-group > textarea {
+    width: 100%;
+
+    min-height: 100px;
+
+    padding: 13px 14px;
+
+    resize: vertical;
+
+    border: 1px solid var(--settings-border);
+
+    border-radius: var(--settings-input-radius);
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: var(--settings-text);
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.form-group > textarea:focus {
+    border-color: var(--settings-green-main);
+
+    box-shadow:
+        0 0 0 3px rgba(46, 125, 50, 0.10);
+}
+
+
+.form-group > textarea::placeholder {
+    color: #a0aaa4;
+}
+
+
+/* =========================================================
+   SMALL HELP TEXT
+   ========================================================= */
+
+.form-group small {
+    display: block;
+
+    margin-top: 7px;
+
+    color: var(--settings-muted);
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 11px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   LOGO UPLOAD BOX
+   ========================================================= */
+
+.logo-upload-box {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    gap: 22px;
+
+    padding: 18px;
+
+    border: 1px dashed #cdd9cf;
+
+    border-radius: 14px;
+
+    background: var(--settings-green-soft);
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease;
+}
+
+
+.logo-upload-box:hover {
+    border-color: #9db6a2;
+
+    background: #f1f9f3;
+}
+
+
+/* =========================================================
+   LOGO PREVIEW
+   ========================================================= */
+
+.logo-preview {
+    width: 100px;
+    height: 100px;
+
+    flex: 0 0 100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px;
+
+    border: 1px solid var(--settings-border);
+
+    border-radius: 14px;
+
+    background: #ffffff;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 4px 14px rgba(20, 83, 45, 0.06);
+}
+
+
+.logo-preview img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+/* =========================================================
+   LOGO UPLOAD CONTENT
+   ========================================================= */
+
+.logo-upload-content {
+    min-width: 0;
+
+    flex: 1;
+}
+
+
+.logo-upload-content strong {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: var(--settings-heading);
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+.logo-upload-content p {
+    margin: 0 0 12px;
+
+    color: var(--settings-muted);
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   UPLOAD BUTTON
+   ========================================================= */
+
+.upload-button {
+    display: inline-flex !important;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    width: auto !important;
+
+    margin: 0 !important;
+    padding: 9px 14px;
+
+    border: 1px solid #c9ddcd;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: var(--settings-green);
+
+    cursor: pointer;
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 12px !important;
+    font-weight: 600 !important;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.upload-button:hover {
+    background: var(--settings-green);
+
+    border-color: var(--settings-green);
+
+    color: #ffffff;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   FORM ACTIONS
+   ========================================================= */
+
+.form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    margin-top: 25px;
+    padding-top: 20px;
+
+    border-top: 1px solid var(--settings-border-light);
+}
+
+
+/* =========================================================
+   SAVE BUTTON
+   ========================================================= */
+
+.save-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    min-height: 43px;
+
+    padding: 10px 18px;
+
+    border: 0;
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--settings-green),
+            var(--settings-green-main)
+        );
+
+    color: #ffffff;
+
+    cursor: pointer;
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    box-shadow:
+        0 5px 14px rgba(27, 94, 32, 0.16);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        opacity 0.2s ease;
+}
+
+
+.save-button:hover {
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 8px 18px rgba(27, 94, 32, 0.22);
+}
+
+
+.save-button:active {
+    transform: translateY(0);
+
+    box-shadow:
+        0 4px 10px rgba(27, 94, 32, 0.16);
+}
+
+
+.save-button:focus-visible {
+    outline: 3px solid rgba(46, 125, 50, 0.20);
+
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   DISPLAY SETTINGS GRID
+   ========================================================= */
+
+.display-settings-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 14px 16px;
+}
+
+
+/* =========================================================
+   DISPLAY SETTING ROW
+   ========================================================= */
+
+.setting-switch-row {
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 16px;
+
+    padding: 15px 16px;
+
+    border: 1px solid var(--settings-border-light);
+
+    border-radius: 13px;
+
+    background: #fbfdfb;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.setting-switch-row:hover {
+    border-color: #cbdccc;
+
+    background: #f7fbf8;
+
+    box-shadow:
+        0 4px 12px rgba(20, 83, 45, 0.05);
+}
+
+
+/* =========================================================
+   SWITCH TEXT
+   ========================================================= */
+
+.switch-text {
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+.switch-icon {
+    width: 36px;
+    height: 36px;
+
+    flex: 0 0 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: var(--settings-green-light);
+
+    color: var(--settings-green);
+
+    font-size: 14px;
+}
+
+
+.switch-text > div:last-child {
+    min-width: 0;
+}
+
+
+.switch-text strong {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: var(--settings-text);
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+.switch-text small {
+    display: block;
+
+    color: var(--settings-muted);
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 11px;
+
+    line-height: 1.45;
+}
+
+
+/* =========================================================
+   SWITCH CONTROL
+   ========================================================= */
+
+.switch-control {
+    position: relative;
+
+    flex: 0 0 auto;
+
+    width: 46px;
+    height: 25px;
+}
+
+
+.switch-control input {
+    position: absolute;
+
+    width: 1px;
+    height: 1px;
+
+    opacity: 0;
+
+    pointer-events: none;
+}
+
+
+.toggle {
+    position: absolute;
+
+    inset: 0;
+
+    display: block;
+
+    border-radius: 999px;
+
+    background: #d1d5db;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease;
+}
+
+
+.toggle::after {
+    content: "";
+
+    position: absolute;
+
+    top: 3px;
+    left: 3px;
+
+    width: 19px;
+    height: 19px;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 2px 5px rgba(0, 0, 0, 0.15);
+
+    transition:
+        transform 0.25s ease;
+}
+
+
+.switch-control input:checked + .toggle {
+    background: var(--settings-green-main);
+}
+
+
+.switch-control input:checked + .toggle::after {
+    transform: translateX(21px);
+}
+
+
+.switch-control input:focus-visible + .toggle {
+    outline: 3px solid rgba(46, 125, 50, 0.16);
+
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   DISABLED DISPLAY SETTING
+   ========================================================= */
+
+.setting-disabled {
+    opacity: 0.55;
+
+    cursor: not-allowed;
+}
+
+
+.setting-disabled:hover {
+    border-color: var(--settings-border-light);
+
+    background: #fbfdfb;
+
+    box-shadow: none;
+}
+
+
+/* =========================================================
+   PASSWORD INPUT
+   ========================================================= */
+
+.password-input {
+    position: relative;
+
+    width: 100%;
+}
+
+
+.password-input input {
+    width: 100%;
+    height: 46px;
+
+    padding: 0 45px 0 14px;
+
+    border: 1px solid var(--settings-border);
+
+    border-radius: var(--settings-input-radius);
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: var(--settings-text);
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 13px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.password-input input:focus {
+    border-color: var(--settings-green-main);
+
+    box-shadow:
+        0 0 0 3px rgba(46, 125, 50, 0.10);
+}
+
+
+.password-input button {
+    position: absolute;
+
+    top: 50%;
+    right: 5px;
+
+    transform: translateY(-50%);
+
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: 0;
+    border-radius: 8px;
+
+    background: transparent;
+
+    color: #7a8580;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+
+.password-input button:hover {
+    background: var(--settings-green-light);
+
+    color: var(--settings-green);
+}
+
+
+/* =========================================================
+   PASSWORD NOTE
+   ========================================================= */
+
+.password-note {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 9px;
+
+    margin-top: 20px;
+    padding: 12px 14px;
+
+    border: 1px solid #dbeade;
+
+    border-radius: 10px;
+
+    background: var(--settings-green-soft);
+
+    color: var(--settings-muted);
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 12px;
+
+    line-height: 1.55;
+}
+
+
+.password-note i {
+    flex: 0 0 auto;
+
+    margin-top: 2px;
+
+    color: var(--settings-green);
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   INPUT VALIDATION
+   ========================================================= */
+
+.form-group input:invalid:not(:placeholder-shown),
+.form-group textarea:invalid:not(:placeholder-shown) {
+    border-color: #f0a5a5;
+}
+
+
+.form-group input:focus:invalid,
+.form-group textarea:focus:invalid {
+    border-color: #dc2626;
+
+    box-shadow:
+        0 0 0 3px rgba(220, 38, 38, 0.08);
+}
+
+
+/* =========================================================
+   SELECTION
+   ========================================================= */
+
+.admin-page ::selection {
+    background: rgba(46, 125, 50, 0.18);
+
+    color: var(--settings-heading);
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+.gc-main-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+
+.gc-main-content::-webkit-scrollbar-track {
+    background: #eef2ef;
+}
+
+
+.gc-main-content::-webkit-scrollbar-thumb {
+    background: #c4d0c7;
+
+    border-radius: 10px;
+}
+
+
+.gc-main-content::-webkit-scrollbar-thumb:hover {
+    background: #aab9ae;
+}
+
+
+/* =========================================================
+   LARGE TABLET
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .gc-main-content {
+        padding: 28px 26px 55px;
+    }
+
+
+    .settings-card {
+        padding: 23px;
+    }
+
+
+    .settings-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    .display-settings-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+   Sidebar becomes 72px
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+    .gc-main-content {
+        width: calc(100% - var(--sidebar-collapsed-width));
+
+        margin-left: var(--sidebar-collapsed-width);
+
+        padding: 25px 22px 50px;
+    }
+
+
+    .admin-page {
+        max-width: none;
+    }
+
+
+    .settings-header {
+        margin-bottom: 21px;
+    }
+
+
+    .settings-title-row {
+        gap: 13px;
+    }
+
+
+    .settings-icon {
+        width: 48px;
+        height: 48px;
+
+        flex-basis: 48px;
+
+        border-radius: 13px;
+
+        font-size: 18px;
+    }
+
+
+    .settings-header h1 {
+        font-size: 24px;
+    }
+
+
+    .settings-header p {
+        font-size: 13px;
+    }
+
+
+    .settings-card {
+        padding: 21px;
+
+        border-radius: 16px;
+    }
+
+
+    .settings-card-header {
+        margin-bottom: 21px;
+    }
+
+
+    .settings-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .settings-grid .full-width {
+        grid-column: auto;
+    }
+
+
+    .display-settings-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .gc-main-content {
+        width: calc(100% - var(--sidebar-collapsed-width));
+
+        margin-left: var(--sidebar-collapsed-width);
+
+        padding: 20px 15px 40px;
+    }
+
+
+    .settings-title-row {
+        align-items: flex-start;
+
+        gap: 11px;
+    }
+
+
+    .settings-icon {
+        width: 44px;
+        height: 44px;
+
+        flex-basis: 44px;
+
+        border-radius: 12px;
+
+        font-size: 16px;
+    }
+
+
+    .settings-header h1 {
+        font-size: 21px;
+    }
+
+
+    .settings-header p {
+        margin-top: 4px;
+
+        font-size: 12px;
+    }
+
+
+    .settings-card {
+        margin-bottom: 18px;
+
+        padding: 18px;
+
+        border-radius: 14px;
+    }
+
+
+    .settings-card-header {
+        gap: 11px;
+
+        margin-bottom: 19px;
+    }
+
+
+    .card-icon {
+        width: 39px;
+        height: 39px;
+
+        flex-basis: 39px;
+
+        border-radius: 10px;
+
+        font-size: 15px;
+    }
+
+
+    .settings-card-header h2 {
+        font-size: 16px;
+    }
+
+
+    .settings-card-header p {
+        font-size: 11px;
+    }
+
+
+    .settings-grid {
+        gap: 17px;
+    }
+
+
+    .form-group label {
+        font-size: 12px;
+    }
+
+
+    .input-icon input,
+    .password-input input {
+        height: 44px;
+
+        font-size: 12px;
+    }
+
+
+    .input-icon textarea,
+    .form-group > textarea {
+        font-size: 12px;
+    }
+
+
+    .logo-upload-box {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+
+    .logo-preview {
+        width: 90px;
+        height: 90px;
+
+        flex-basis: 90px;
+    }
+
+
+    .logo-upload-content {
+        width: 100%;
+    }
+
+
+    .form-actions {
+        margin-top: 20px;
+        padding-top: 17px;
+    }
+
+
+    .save-button {
+        width: 100%;
+
+        min-height: 44px;
+    }
+
+
+    .setting-switch-row {
+        padding: 13px;
+
+        gap: 10px;
+    }
+
+
+    .switch-text {
+        gap: 9px;
+    }
+
+
+    .switch-icon {
+        width: 33px;
+        height: 33px;
+
+        flex-basis: 33px;
+
+        font-size: 12px;
+    }
+
+
+    .switch-text strong {
+        font-size: 12px;
+    }
+
+
+    .switch-text small {
+        font-size: 10px;
+    }
+
+
+    .password-note {
+        font-size: 11px;
+    }
+
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+    .gc-main-content {
+        padding: 16px 10px 30px;
+    }
+
+
+    .settings-header {
+        margin-bottom: 18px;
+    }
+
+
+    .settings-title-row {
+        gap: 9px;
+    }
+
+
+    .settings-icon {
+        width: 40px;
+        height: 40px;
+
+        flex-basis: 40px;
+
+        border-radius: 10px;
+
+        font-size: 15px;
+    }
+
+
+    .settings-header h1 {
+        font-size: 19px;
+    }
+
+
+    .settings-header p {
+        font-size: 11px;
+    }
+
+
+    .settings-card {
+        padding: 15px;
+
+        border-radius: 13px;
+    }
+
+
+    .settings-card-header {
+        align-items: flex-start;
+    }
+
+
+    .card-icon {
+        width: 36px;
+        height: 36px;
+
+        flex-basis: 36px;
+    }
+
+
+    .settings-card-header h2 {
+        font-size: 15px;
+    }
+
+
+    .settings-card-header p {
+        font-size: 10px;
+    }
+
+
+    .logo-upload-box {
+        padding: 14px;
+    }
+
+
+    .display-settings-grid {
+        gap: 10px;
+    }
+
+
+    .setting-switch-row {
+        padding: 11px;
+    }
+
+
+    .switch-control {
+        width: 42px;
+        height: 23px;
+    }
+
+
+    .toggle::after {
+        width: 17px;
+        height: 17px;
+    }
+
+
+    .switch-control input:checked + .toggle::after {
+        transform: translateX(19px);
+    }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .settings-card,
+    .settings-alert,
+    .alert-close,
+    .upload-button,
+    .save-button,
+    .setting-switch-row,
+    .toggle,
+    .toggle::after,
+    .password-input button,
+    .input-icon input,
+    .input-icon textarea,
+    .form-group > textarea {
+        transition: none !important;
+    }
+
+}

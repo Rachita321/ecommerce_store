@@ -1,0 +1,1216 @@
+
+/* =========================================================
+   GLOWCARE ADMIN
+   INVENTORY MANAGEMENT CSS
+   Matches inventory.php + admin.css + sidebar
+========================================================= */
+
+
+/* =========================================================
+   PAGE TITLE
+========================================================= */
+
+.content > h1 {
+    color: #1b5e20;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+
+/* =========================================================
+   INVENTORY SUMMARY CARDS
+========================================================= */
+
+.cards {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+}
+
+
+/* Individual Card */
+
+.cards .card {
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    padding: 24px;
+
+    min-height: 130px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.07);
+
+    border: 1px solid #edf2ed;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Card Hover */
+
+.cards .card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 14px 30px rgba(46, 125, 50, 0.12);
+}
+
+
+/* Card Heading */
+
+.cards .card h3 {
+    margin: 0 0 8px;
+
+    color: #6b7280;
+
+    font-size: 14px;
+
+    font-weight: 500;
+}
+
+
+/* Card Number */
+
+.cards .card p {
+    margin: 0;
+
+    color: #1b5e20;
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+}
+
+
+/* =========================================================
+   DIFFERENT CARD COLORS
+========================================================= */
+
+.cards .card:nth-child(1) {
+    border-left: 5px solid #2e7d32;
+}
+
+.cards .card:nth-child(2) {
+    border-left: 5px solid #1976d2;
+}
+
+.cards .card:nth-child(3) {
+    border-left: 5px solid #f9a825;
+}
+
+.cards .card:nth-child(4) {
+    border-left: 5px solid #d32f2f;
+}
+
+
+/* =========================================================
+   SEARCH BOX
+========================================================= */
+
+.search-box {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    background: #ffffff;
+
+    padding: 18px;
+
+    margin-bottom: 25px;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.06);
+
+    border: 1px solid #edf2ed;
+}
+
+
+/* Search Input */
+
+.search-box input {
+    flex: 1;
+
+    width: auto;
+
+    height: 46px;
+
+    padding: 0 16px;
+
+    margin: 0;
+
+    border: 1px solid #dfe5df;
+
+    border-radius: 12px;
+
+    background: #ffffff;
+
+    color: #333;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Search Input Focus */
+
+.search-box input:focus {
+    border-color: #2e7d32;
+
+    box-shadow:
+        0 0 0 4px rgba(46, 125, 50, 0.10);
+}
+
+
+/* Search Button */
+
+.search-box button {
+    height: 46px;
+
+    padding: 0 25px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2e7d32,
+            #43a047
+        );
+
+    color: #ffffff;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Search Button Hover */
+
+.search-box button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 18px rgba(46, 125, 50, 0.22);
+}
+
+
+/* =========================================================
+   TABLE CONTAINER
+========================================================= */
+
+.content table {
+    width: 100%;
+
+    min-width: 900px;
+
+    border-collapse: collapse;
+
+    background: #ffffff;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.content table thead {
+    background:
+        linear-gradient(
+            135deg,
+            #1b5e20,
+            #2e7d32
+        );
+
+    color: #ffffff;
+}
+
+
+.content table th {
+    padding: 15px 12px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    text-align: center;
+
+    white-space: nowrap;
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   TABLE BODY
+========================================================= */
+
+.content table td {
+    padding: 14px 12px;
+
+    text-align: center;
+
+    font-size: 13px;
+
+    color: #374151;
+
+    border-bottom: 1px solid #edf0ed;
+
+    vertical-align: middle;
+}
+
+
+/* Table Row */
+
+.content table tbody tr {
+    transition: background 0.2s ease;
+}
+
+
+/* Row Hover */
+
+.content table tbody tr:hover {
+    background: #f5faf5;
+}
+
+
+/* Last Row */
+
+.content table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =========================================================
+   PRODUCT IMAGE
+========================================================= */
+
+.content table .product-img {
+    width: 58px;
+
+    height: 58px;
+
+    object-fit: cover;
+
+    display: block;
+
+    margin: auto;
+
+    border-radius: 12px;
+
+    border: 1px solid #e5ebe5;
+
+    background: #f7faf7;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Image Hover */
+
+.content table tbody tr:hover .product-img {
+    transform: scale(1.05);
+}
+
+
+/* =========================================================
+   STOCK BADGES
+========================================================= */
+
+.badge {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 95px;
+
+    padding: 6px 13px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+
+/* In Stock */
+
+.badge.green {
+    background: #dff3e2;
+
+    color: #176b2c;
+}
+
+
+/* Low Stock */
+
+.badge.orange {
+    background: #fff1cc;
+
+    color: #9a6500;
+}
+
+
+/* Out of Stock */
+
+.badge.red {
+    background: #fde1e1;
+
+    color: #b42318;
+}
+
+
+/* =========================================================
+   ACTION BUTTONS
+========================================================= */
+
+.content table td:last-child {
+    white-space: nowrap;
+}
+
+
+/* Main Button */
+
+.btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 36px;
+
+    padding: 8px 14px;
+
+    margin: 2px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2e7d32,
+            #43a047
+        );
+
+    color: #ffffff;
+
+    border-radius: 20px;
+
+    text-decoration: none;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    transition: all 0.25s ease;
+}
+
+
+/* Main Button Hover */
+
+.btn:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 7px 15px rgba(46, 125, 50, 0.20);
+
+    color: #ffffff;
+}
+
+
+/* History Button */
+
+.btn.secondary {
+    background: #eef2f7;
+
+    color: #475569;
+}
+
+
+/* History Hover */
+
+.btn.secondary:hover {
+    background: #e2e8f0;
+
+    color: #334155;
+
+    box-shadow:
+        0 5px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================================================
+   TABLE SCROLL
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .content {
+        overflow-x: hidden;
+    }
+
+    .content table {
+        display: table;
+
+        min-width: 900px;
+    }
+
+    .content {
+        overflow-x: auto;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 16px;
+    }
+
+
+    .cards .card {
+        padding: 20px;
+
+        min-height: 120px;
+    }
+
+
+    .cards .card p {
+        font-size: 26px;
+    }
+
+
+    .search-box {
+        padding: 15px;
+    }
+
+
+    .content table {
+        min-width: 850px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .cards {
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+    }
+
+
+    .cards .card {
+        min-height: 105px;
+
+        padding: 18px;
+    }
+
+
+    .cards .card p {
+        font-size: 25px;
+    }
+
+
+    /* Search becomes vertical */
+
+    .search-box {
+        flex-direction: column;
+
+        align-items: stretch;
+
+        padding: 15px;
+    }
+
+
+    .search-box input {
+        width: 100%;
+    }
+
+
+    .search-box button {
+        width: 100%;
+    }
+
+
+    /* Table scrolling */
+
+    .content {
+        overflow-x: hidden;
+    }
+
+
+    .table-wrapper {
+        overflow-x: auto;
+    }
+
+
+    .content table {
+        min-width: 850px;
+    }
+
+
+    .badge {
+        min-width: 90px;
+    }
+
+
+    .btn {
+        padding: 7px 12px;
+
+        font-size: 11px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .content > h1 {
+        font-size: 22px;
+
+        margin-bottom: 18px;
+    }
+
+
+    .cards .card h3 {
+        font-size: 13px;
+    }
+
+
+    .cards .card p {
+        font-size: 23px;
+    }
+
+
+    .search-box {
+        padding: 12px;
+    }
+
+
+    .search-box input,
+    .search-box button {
+        height: 44px;
+    }
+
+}
+
+/* =========================================================
+   ADD STOCK PAGE
+   Compact layout for add_stock.php
+========================================================= */
+
+
+/* =========================================================
+   STOCK CARD
+========================================================= */
+
+.stock-card {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    background: #ffffff;
+
+    padding: 30px;
+
+    border-radius: 18px;
+
+    border: 1px solid #e8eee9;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+
+/* =========================================================
+   STOCK HEADER
+========================================================= */
+
+.stock-header {
+    margin-bottom: 25px;
+}
+
+.stock-header h1 {
+    margin: 0 0 7px;
+
+    color: #1b5e20;
+
+    font-size: 30px;
+
+    font-weight: 700;
+}
+
+.stock-header p {
+    margin: 0;
+
+    color: #6b7280;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   ALERT
+========================================================= */
+
+.stock-card .alert {
+    padding: 13px 16px;
+
+    margin-bottom: 20px;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+.stock-card .alert.error {
+    background: #fff1f1;
+
+    color: #b42318;
+
+    border: 1px solid #f2cccc;
+}
+
+
+/* =========================================================
+   TWO COLUMN LAYOUT
+========================================================= */
+
+.stock-layout {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 380px minmax(0, 1fr);
+
+    gap: 30px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   PRODUCT INFORMATION CARD
+========================================================= */
+
+.product-info {
+    width: 100%;
+
+    padding: 20px;
+
+    background: #f8fbf8;
+
+    border: 1px solid #e3ebe4;
+
+    border-radius: 16px;
+}
+
+
+/* =========================================================
+   PRODUCT IMAGE BOX
+========================================================= */
+
+.product-image {
+    width: 100% !important;
+
+    height: 270px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    padding: 15px;
+
+    margin-bottom: 18px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5ebe6;
+
+    border-radius: 14px;
+
+    overflow: hidden !important;
+}
+
+
+/* =========================================================
+   IMPORTANT:
+   PREVENT HUGE PRODUCT IMAGE
+========================================================= */
+
+.product-image img {
+    display: block !important;
+
+    width: auto !important;
+
+    height: auto !important;
+
+    max-width: 90% !important;
+
+    max-height: 235px !important;
+
+    min-width: 0 !important;
+
+    object-fit: contain !important;
+
+    margin: 0 auto !important;
+
+    border-radius: 10px;
+}
+
+
+/* =========================================================
+   PRODUCT DETAILS
+========================================================= */
+
+.product-details {
+    padding: 0 4px;
+}
+
+.product-details h2 {
+    margin: 0 0 14px;
+
+    color: #1b5e20;
+
+    font-size: 20px;
+
+    font-weight: 700;
+
+    line-height: 1.35;
+}
+
+.product-details p {
+    margin: 9px 0;
+
+    color: #5f6b63;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+.product-details strong {
+    color: #34443a;
+}
+
+
+/* =========================================================
+   CURRENT STOCK
+========================================================= */
+
+.stock-value {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 45px;
+
+    margin-left: 5px;
+
+    padding: 5px 10px;
+
+    background: #e3f3e5;
+
+    color: #176b2c;
+
+    border-radius: 8px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   STOCK FORM
+========================================================= */
+
+.stock-form {
+    width: 100%;
+
+    padding: 25px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5ebe6;
+
+    border-radius: 16px;
+}
+
+
+/* =========================================================
+   FORM GROUP
+========================================================= */
+
+.stock-form .form-group {
+    margin-bottom: 22px;
+}
+
+.stock-form .form-group label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #34443a;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   INPUT
+========================================================= */
+
+.stock-form input[type="number"] {
+    width: 100%;
+
+    height: 48px;
+
+    padding: 0 14px;
+
+    border: 1px solid #dce5de;
+
+    border-radius: 10px;
+
+    background: #fbfdfb;
+
+    color: #333;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: all 0.25s ease;
+}
+
+.stock-form input[type="number"]:focus {
+    border-color: #2e7d32;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 0 0 4px rgba(46, 125, 50, 0.10);
+}
+
+
+/* =========================================================
+   TEXTAREA
+========================================================= */
+
+.stock-form textarea {
+    width: 100%;
+
+    min-height: 130px;
+
+    padding: 13px 14px;
+
+    border: 1px solid #dce5de;
+
+    border-radius: 10px;
+
+    background: #fbfdfb;
+
+    color: #333;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+
+    resize: vertical;
+
+    outline: none;
+
+    transition: all 0.25s ease;
+}
+
+.stock-form textarea:focus {
+    border-color: #2e7d32;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 0 0 4px rgba(46, 125, 50, 0.10);
+}
+
+
+/* =========================================================
+   BUTTON AREA
+========================================================= */
+
+.form-buttons {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-top: 25px;
+}
+
+
+/* =========================================================
+   ADD STOCK BUTTON
+========================================================= */
+
+.save-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    min-height: 46px;
+
+    padding: 0 23px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1b5e20,
+            #43a047
+        );
+
+    color: #ffffff;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.save-btn:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 18px rgba(46, 125, 50, 0.22);
+}
+
+
+/* =========================================================
+   CANCEL BUTTON
+========================================================= */
+
+.cancel-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 46px;
+
+    padding: 0 23px;
+
+    border-radius: 10px;
+
+    background: #eef2ef;
+
+    color: #526057;
+
+    text-decoration: none;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition: all 0.25s ease;
+}
+
+.cancel-btn:hover {
+    background: #dfe6e1;
+
+    color: #26372c;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .stock-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .product-info {
+        display: grid;
+
+        grid-template-columns: 280px 1fr;
+
+        gap: 22px;
+
+        align-items: center;
+    }
+
+    .product-image {
+        height: 230px !important;
+
+        margin-bottom: 0;
+    }
+
+    .product-image img {
+        max-height: 200px !important;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .stock-card {
+        padding: 20px;
+    }
+
+    .stock-header h1 {
+        font-size: 25px;
+    }
+
+    .product-info {
+        display: block;
+    }
+
+    .product-image {
+        height: 240px !important;
+
+        margin-bottom: 18px;
+    }
+
+    .product-image img {
+        max-width: 85% !important;
+
+        max-height: 210px !important;
+    }
+
+    .stock-form {
+        padding: 20px;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .save-btn,
+    .cancel-btn {
+        width: 100%;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 450px) {
+
+    .stock-card {
+        padding: 15px;
+    }
+
+    .stock-header h1 {
+        font-size: 22px;
+    }
+
+    .product-image {
+        height: 210px !important;
+    }
+
+    .product-image img {
+        max-height: 180px !important;
+    }
+
+    .stock-form {
+        padding: 16px;
+    }
+}

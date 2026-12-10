@@ -1,0 +1,1063 @@
+/* =========================================================
+   GLOWCARE FOOTER
+   Dark Green GlowCare Theme
+   Same Existing Design + Layout
+========================================================= */
+
+.gc-footer {
+    --gc-dark: #0f3d20;
+    --gc-dark-2: #123f22;
+    --gc-green: #1b5e20;
+    --gc-green-2: #2e7d32;
+    --gc-green-3: #388e3c;
+
+    --gc-light-green: #eaf4ec;
+    --gc-soft-green: #f4f8f4;
+    --gc-bg: #f8faf8;
+
+    --gc-text: #243329;
+    --gc-muted: #66756a;
+    --gc-light-text: #819087;
+
+    --gc-white: #ffffff;
+    --gc-border: #dce8de;
+
+    width: 100%;
+    margin: 0;
+
+    background: var(--gc-white);
+    color: var(--gc-text);
+
+    font-family: "Poppins", sans-serif;
+}
+
+
+/* =========================================================
+   MAIN FOOTER
+========================================================= */
+
+.gc-footer-main {
+    position: relative;
+
+    padding: 58px 0 50px;
+
+    background:
+        radial-gradient(
+            circle at 5% 10%,
+            rgba(129, 199, 132, 0.10),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 95% 85%,
+            rgba(76, 175, 80, 0.08),
+            transparent 28%
+        ),
+        linear-gradient(
+            180deg,
+            #14532d 0%,
+            #1b5e20 55%,
+            #145c27 100%
+        );
+
+    border-top: 1px solid #0f431d;
+}
+
+
+.gc-footer-container {
+    width: min(1180px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   MAIN GRID
+========================================================= */
+
+.gc-footer-main .gc-footer-container {
+    display: grid;
+
+    grid-template-columns:
+        minmax(280px, 1.45fr)
+        minmax(135px, 0.8fr)
+        minmax(150px, 0.85fr)
+        minmax(250px, 1.25fr);
+
+    gap: 48px;
+}
+
+
+/* =========================================================
+   BRAND
+========================================================= */
+
+.gc-footer-brand {
+    min-width: 0;
+}
+
+
+.gc-footer-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+
+    margin-bottom: 16px;
+
+    color: #ffffff;
+    text-decoration: none;
+}
+
+
+.gc-footer-logo img {
+    display: block;
+
+    width: auto;
+    max-width: 155px;
+    height: 52px;
+
+    object-fit: contain;
+}
+
+
+.gc-logo-icon {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+
+    color: #c5e4c8;
+
+    font-size: 20px;
+}
+
+
+.gc-footer-brand-name {
+    color: #ffffff;
+
+    font-family: "Cormorant Garamond", Georgia, serif;
+
+    font-size: 31px;
+    font-weight: 700;
+
+    letter-spacing: 0.2px;
+}
+
+
+.gc-footer-description {
+    max-width: 390px;
+
+    margin: 0 0 24px;
+
+    color: #c9dfcc;
+
+    font-size: 12.5px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   TRUST ITEMS
+========================================================= */
+
+.gc-footer-trust {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+
+    margin-bottom: 25px;
+}
+
+
+.gc-trust-item {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+.gc-trust-icon {
+    width: 33px;
+    height: 33px;
+
+    flex: 0 0 33px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+
+    color: #b9dfbd;
+
+    font-size: 13px;
+}
+
+
+.gc-trust-item strong {
+    display: block;
+
+    color: #ffffff;
+
+    font-size: 10.5px;
+    font-weight: 600;
+
+    line-height: 1.35;
+}
+
+
+.gc-trust-item small {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #a9c8ad;
+
+    font-size: 8.8px;
+
+    line-height: 1.35;
+}
+
+
+/* =========================================================
+   SOCIAL
+========================================================= */
+
+.gc-footer-social {
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+}
+
+
+.gc-footer-social > span {
+    color: #c5ddc8;
+
+    font-size: 9px;
+    font-weight: 600;
+
+    text-transform: uppercase;
+    letter-spacing: 0.9px;
+}
+
+
+.gc-social-list {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+}
+
+
+.gc-social-list a {
+    width: 33px;
+    height: 33px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    border: 1px solid rgba(255, 255, 255, 0.16);
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.10);
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.gc-social-list a:hover {
+    transform: translateY(-3px);
+
+    background: #ffffff;
+
+    border-color: #ffffff;
+
+    color: var(--gc-green);
+}
+
+
+/* =========================================================
+   FOOTER COLUMNS
+========================================================= */
+
+.gc-footer-column {
+    min-width: 0;
+}
+
+
+.gc-footer-column h3 {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 4px 0 21px;
+
+    color: #ffffff;
+
+    font-size: 13.5px;
+    font-weight: 700;
+
+    letter-spacing: 0.1px;
+}
+
+
+.gc-heading-icon {
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    border: 1px solid rgba(255, 255, 255, 0.14);
+
+    color: #b9dfbd;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   LINKS
+========================================================= */
+
+.gc-footer-column ul {
+    list-style: none;
+
+    margin: 0;
+    padding: 0;
+}
+
+
+.gc-footer-column li {
+    margin: 0;
+    padding: 0;
+}
+
+
+.gc-footer-column li + li {
+    margin-top: 11px;
+}
+
+
+.gc-footer-column li a {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    color: #c5ddc8;
+
+    text-decoration: none;
+
+    font-size: 11px;
+
+    line-height: 1.5;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.gc-footer-column li a i {
+    color: #91c197;
+
+    font-size: 7px;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.gc-footer-column li a:hover {
+    color: #ffffff;
+
+    transform: translateX(3px);
+}
+
+
+.gc-footer-column li a:hover i {
+    color: #b9dfbd;
+
+    transform: translateX(2px);
+}
+
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.gc-footer-contact {
+    min-width: 0;
+}
+
+
+.gc-contact-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+}
+
+
+.gc-contact-item {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 11px;
+}
+
+
+.gc-contact-icon {
+    width: 33px;
+    height: 33px;
+
+    flex: 0 0 33px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    border: 1px solid rgba(255, 255, 255, 0.14);
+
+    color: #b9dfbd;
+
+    font-size: 12px;
+}
+
+
+.gc-contact-item > div {
+    min-width: 0;
+}
+
+
+.gc-contact-item small {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #a9c8ad;
+
+    font-size: 8.5px;
+    font-weight: 600;
+
+    text-transform: uppercase;
+    letter-spacing: 0.55px;
+}
+
+
+.gc-contact-item p {
+    margin: 0;
+
+    color: #e0eee2;
+
+    font-size: 11px;
+
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+}
+
+
+.gc-contact-item p a {
+    color: #e0eee2;
+
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+
+.gc-contact-item p a:hover {
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   WHATSAPP BUTTON
+========================================================= */
+
+.gc-whatsapp {
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+
+    width: 100%;
+
+    margin-top: 20px;
+    padding: 11px 13px;
+
+    border-radius: 11px;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.gc-whatsapp:hover {
+    transform: translateY(-2px);
+
+    background: rgba(255, 255, 255, 0.16);
+
+    border-color: rgba(255, 255, 255, 0.24);
+
+    color: #ffffff;
+}
+
+
+.gc-whatsapp > span {
+    width: 33px;
+    height: 33px;
+
+    flex: 0 0 33px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: #43a047;
+
+    color: #ffffff;
+
+    font-size: 14px;
+}
+
+
+.gc-whatsapp strong {
+    display: block;
+
+    color: #ffffff;
+
+    font-size: 10px;
+    font-weight: 600;
+}
+
+
+.gc-whatsapp small {
+    display: block;
+
+    margin-top: 2px;
+
+    color: #c5ddc8;
+
+    font-size: 8.5px;
+}
+
+
+/* =========================================================
+   FEATURE BAR
+   Kept light to match existing GlowCare design
+========================================================= */
+
+.gc-footer-features {
+    background: var(--gc-soft-green);
+
+    border-top: 1px solid var(--gc-border);
+    border-bottom: 1px solid var(--gc-border);
+}
+
+
+.gc-features-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    min-height: 80px;
+}
+
+
+.gc-feature {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 16px 22px;
+
+    border-right: 1px solid var(--gc-border);
+}
+
+
+.gc-feature:first-child {
+    padding-left: 0;
+}
+
+
+.gc-feature:last-child {
+    padding-right: 0;
+
+    border-right: 0;
+}
+
+
+.gc-feature-icon {
+    width: 37px;
+    height: 37px;
+
+    flex: 0 0 37px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: #ffffff;
+
+    border: 1px solid #dce8de;
+
+    color: var(--gc-green-2);
+
+    font-size: 14px;
+
+    box-shadow: 0 2px 6px rgba(20, 83, 45, 0.04);
+}
+
+
+.gc-feature strong {
+    display: block;
+
+    color: var(--gc-text);
+
+    font-size: 10.5px;
+    font-weight: 600;
+}
+
+
+.gc-feature small {
+    display: block;
+
+    margin-top: 3px;
+
+    color: var(--gc-light-text);
+
+    font-size: 8.8px;
+}
+
+
+/* =========================================================
+   BOTTOM BAR
+========================================================= */
+
+.gc-footer-bottom {
+    background: #0b3219;
+}
+
+
+.gc-footer-bottom-inner {
+    min-height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+.gc-footer-bottom p {
+    margin: 0;
+
+    color: #b9cdbd;
+
+    font-size: 9px;
+}
+
+
+.gc-footer-bottom p strong {
+    color: #ffffff;
+
+    font-weight: 600;
+}
+
+
+.gc-footer-bottom-links {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+.gc-footer-bottom-links a {
+    color: #b9cdbd;
+
+    text-decoration: none;
+
+    font-size: 9px;
+
+    transition: color 0.2s ease;
+}
+
+
+.gc-footer-bottom-links a:hover {
+    color: #9ed5a2;
+}
+
+
+.gc-footer-bottom-links span {
+    color: #628069;
+
+    font-size: 7px;
+}
+
+
+.gc-footer-made {
+    display: flex;
+    align-items: center;
+
+    gap: 7px;
+
+    color: #9db6a3;
+
+    font-size: 8.5px;
+}
+
+
+.gc-footer-made i {
+    color: #81c784;
+}
+
+
+/* =========================================================
+   LARGE TABLET
+========================================================= */
+
+@media (max-width: 1050px) {
+
+    .gc-footer-main .gc-footer-container {
+        grid-template-columns:
+            minmax(250px, 1.35fr)
+            minmax(130px, 0.8fr)
+            minmax(140px, 0.85fr);
+
+        gap: 40px;
+    }
+
+
+    .gc-footer-contact {
+        grid-column: 1 / -1;
+    }
+
+
+    .gc-contact-list {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+
+        gap: 14px 28px;
+    }
+
+
+    .gc-contact-item {
+        min-width: 180px;
+    }
+
+
+    .gc-whatsapp {
+        max-width: 280px;
+    }
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 780px) {
+
+    .gc-footer-main {
+        padding: 48px 0 42px;
+    }
+
+
+    .gc-footer-container {
+        width: min(100% - 36px, 620px);
+    }
+
+
+    .gc-footer-main .gc-footer-container {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 40px 32px;
+    }
+
+
+    .gc-footer-brand {
+        grid-column: 1 / -1;
+    }
+
+
+    .gc-footer-contact {
+        grid-column: 1 / -1;
+    }
+
+
+    .gc-contact-list {
+        display: grid;
+
+        grid-template-columns: repeat(3, 1fr);
+
+        gap: 15px;
+    }
+
+
+    .gc-contact-item {
+        min-width: 0;
+    }
+
+
+    .gc-whatsapp {
+        max-width: 290px;
+    }
+
+
+    .gc-features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    .gc-feature {
+        padding: 16px 18px;
+
+        border-bottom: 1px solid var(--gc-border);
+    }
+
+
+    .gc-feature:nth-child(2) {
+        border-right: 0;
+    }
+
+
+    .gc-feature:nth-child(3),
+    .gc-feature:nth-child(4) {
+        border-bottom: 0;
+    }
+
+
+    .gc-feature:nth-child(3) {
+        padding-left: 0;
+    }
+
+
+    .gc-feature:nth-child(4) {
+        padding-right: 0;
+    }
+
+
+    .gc-footer-bottom-inner {
+        min-height: auto;
+
+        flex-wrap: wrap;
+
+        padding-top: 17px;
+        padding-bottom: 17px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 560px) {
+
+    .gc-footer-main {
+        padding: 40px 0 34px;
+    }
+
+
+    .gc-footer-container {
+        width: calc(100% - 30px);
+    }
+
+
+    .gc-footer-main .gc-footer-container {
+        grid-template-columns: 1fr;
+
+        gap: 33px;
+    }
+
+
+    .gc-footer-brand,
+    .gc-footer-contact {
+        grid-column: auto;
+    }
+
+
+    .gc-footer-logo img {
+        max-width: 145px;
+        height: 48px;
+    }
+
+
+    .gc-footer-brand-name {
+        font-size: 28px;
+    }
+
+
+    .gc-footer-description {
+        max-width: 100%;
+
+        font-size: 12px;
+    }
+
+
+    .gc-footer-trust {
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 12px;
+    }
+
+
+    .gc-footer-social {
+        flex-wrap: wrap;
+    }
+
+
+    .gc-footer-column h3 {
+        font-size: 13px;
+    }
+
+
+    .gc-footer-column li a {
+        font-size: 11px;
+    }
+
+
+    .gc-contact-list {
+        display: flex;
+        flex-direction: column;
+
+        gap: 13px;
+    }
+
+
+    .gc-contact-item {
+        width: 100%;
+    }
+
+
+    .gc-contact-item p {
+        font-size: 11px;
+    }
+
+
+    .gc-whatsapp {
+        max-width: 100%;
+    }
+
+
+    .gc-features-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .gc-feature,
+    .gc-feature:first-child,
+    .gc-feature:nth-child(3),
+    .gc-feature:nth-child(4),
+    .gc-feature:last-child {
+        padding: 16px 0;
+
+        border-right: 0;
+        border-bottom: 1px solid var(--gc-border);
+    }
+
+
+    .gc-feature:last-child {
+        border-bottom: 0;
+    }
+
+
+    .gc-footer-bottom-inner {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 10px;
+    }
+
+
+    .gc-footer-bottom-links {
+        order: 3;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .gc-footer-brand-name {
+        font-size: 26px;
+    }
+
+
+    .gc-footer-description {
+        font-size: 11.5px;
+    }
+
+
+    .gc-social-list a {
+        width: 30px;
+        height: 30px;
+    }
+
+
+    .gc-footer-bottom p,
+    .gc-footer-bottom-links a {
+        font-size: 8.5px;
+    }
+}

@@ -1,0 +1,375 @@
+/* =========================================================
+   GLOWCARE ADMIN — TOPBAR
+========================================================= */
+
+:root {
+    --topbar-height:    76px;
+
+    --tb-green:         #2e7d32;
+    --tb-green-dark:    #1b5e20;
+    --tb-green-deep:    #14532d;
+    --tb-green-tint:    #eef4ee;
+
+    --tb-text:          #1a1a1a;
+    --tb-text-muted:    #767676;
+    --tb-border:        #e5ebe7;
+
+    --tb-bg:            #ffffff;
+}
+
+
+/* =========================================================
+   TOPBAR
+========================================================= */
+
+.admin-topbar {
+    height: var(--topbar-height);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 0 28px;
+
+    background: var(--tb-bg);
+
+    border-bottom: 1px solid var(--tb-border);
+
+    position: sticky;
+    top: 0;
+
+    z-index: 100;
+
+    font-family: 'Inter', 'Poppins', sans-serif;
+}
+
+
+/* =========================================================
+   LEFT
+========================================================= */
+
+.admin-topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    min-width: 0;
+    flex: 1;
+}
+
+
+/* Menu toggle (visible on mobile) */
+
+.admin-menu-toggle {
+    display: none;
+
+    width: 40px;
+    height: 40px;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #f4f7f4;
+    border: 1px solid var(--tb-border);
+    border-radius: 8px;
+
+    color: var(--tb-text);
+    font-size: 20px;
+
+    cursor: pointer;
+
+    transition: background 0.15s ease;
+}
+
+.admin-menu-toggle:hover {
+    background: var(--tb-green-tint);
+}
+
+
+/* Title block */
+
+.admin-topbar-title {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.admin-topbar-title h1 {
+    margin: 0;
+
+    color: var(--tb-text);
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.admin-topbar-title span {
+    margin-top: 2px;
+
+    color: var(--tb-text-muted);
+    font-size: 12.5px;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+/* =========================================================
+   RIGHT
+========================================================= */
+
+.admin-topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+
+/* =========================================================
+   USER MENU
+========================================================= */
+
+.admin-user-menu {
+    position: relative;
+}
+
+
+.admin-user-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 6px 12px 6px 6px;
+
+    background: #ffffff;
+    border: 1px solid var(--tb-border);
+    border-radius: 999px;
+
+    cursor: pointer;
+
+    transition: all 0.15s ease;
+}
+
+.admin-user-btn:hover {
+    background: #fafcfa;
+    border-color: #cfe0d0;
+}
+
+
+.admin-user-avatar {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        var(--tb-green) 0%,
+        var(--tb-green-dark) 100%
+    );
+
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+
+    border-radius: 50%;
+}
+
+
+.admin-user-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    min-width: 0;
+    text-align: left;
+}
+
+.admin-user-info small {
+    color: var(--tb-text-muted);
+    font-size: 11px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.admin-user-info strong {
+    color: var(--tb-text);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+
+    max-width: 140px;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+.admin-user-chevron {
+    color: var(--tb-text-muted);
+    font-size: 12px;
+
+    transition: transform 0.2s ease;
+}
+
+.admin-user-btn[aria-expanded="true"] .admin-user-chevron {
+    transform: rotate(180deg);
+}
+
+
+/* =========================================================
+   DROPDOWN
+========================================================= */
+
+.admin-user-dropdown {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+
+    min-width: 220px;
+
+    padding: 8px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--tb-border);
+    border-radius: 12px;
+
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.08),
+        0 2px 8px rgba(0, 0, 0, 0.04);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(-6px);
+
+    transition:
+        opacity 0.15s ease,
+        transform 0.15s ease,
+        visibility 0.15s ease;
+
+    z-index: 200;
+}
+
+.admin-user-dropdown.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+
+.admin-user-dropdown a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 10px 12px;
+
+    border-radius: 8px;
+
+    color: var(--tb-text);
+    font-size: 13px;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.admin-user-dropdown a i {
+    font-size: 15px;
+    color: var(--tb-text-muted);
+    width: 18px;
+    text-align: center;
+
+    transition: color 0.15s ease;
+}
+
+.admin-user-dropdown a:hover {
+    background: var(--tb-green-tint);
+    color: var(--tb-green-dark);
+}
+
+.admin-user-dropdown a:hover i {
+    color: var(--tb-green-dark);
+}
+
+
+.admin-user-dropdown-divider {
+    height: 1px;
+    margin: 6px 4px;
+
+    background: var(--tb-border);
+}
+
+
+.admin-user-dropdown-logout {
+    color: #c43d3d !important;
+}
+
+.admin-user-dropdown-logout i {
+    color: #c43d3d !important;
+}
+
+.admin-user-dropdown-logout:hover {
+    background: #fff4f4 !important;
+    color: #c43d3d !important;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .admin-topbar {
+        padding: 0 16px;
+        height: 68px;
+    }
+
+    .admin-menu-toggle {
+        display: flex;
+    }
+
+    .admin-topbar-title h1 {
+        font-size: 18px;
+    }
+
+    .admin-topbar-title span {
+        display: none;
+    }
+
+    .admin-user-info {
+        display: none;
+    }
+
+    .admin-user-btn {
+        padding: 4px;
+    }
+
+    .admin-user-chevron {
+        display: none;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .admin-topbar-title h1 {
+        font-size: 16px;
+    }
+}

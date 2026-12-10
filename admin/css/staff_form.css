@@ -1,0 +1,416 @@
+/* =========================================================
+   STAFF FORM
+========================================================= */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.page-header h1 {
+    margin: 0 0 6px;
+    color: #1b5e20;
+    font-size: 28px;
+}
+
+.page-header p {
+    margin: 0;
+    color: #78909c;
+}
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 18px;
+    border: 1px solid #d8e4da;
+    border-radius: 9px;
+    color: #2e7d32;
+    background: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-btn:hover {
+    background: #f1f8f2;
+}
+
+
+/* =========================================================
+   FORM CARD
+========================================================= */
+
+.form-card {
+    max-width: 850px;
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    border: 1px solid #e2e9e3;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.form-group {
+    margin-bottom: 21px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #37474f;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-group label span {
+    color: #d32f2f;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1px solid #d8e3da;
+    border-radius: 9px;
+    background: #fff;
+    color: #333;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #2e7d32;
+    box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.10);
+}
+
+
+/* =========================================================
+   PASSWORD
+========================================================= */
+
+.password-field {
+    position: relative;
+}
+
+.password-field input {
+    padding-right: 50px;
+}
+
+.password-field button {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: #607d8b;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   ALERT
+========================================================= */
+
+.alert {
+    max-width: 850px;
+    box-sizing: border-box;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+.alert.error {
+    background: #ffebee;
+    color: #c62828;
+    border: 1px solid #ffcdd2;
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1px solid #edf1ee;
+}
+
+.cancel-btn,
+.save-btn {
+    padding: 12px 20px;
+    border-radius: 9px;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.cancel-btn {
+    border: 1px solid #d5ded7;
+    color: #546e7a;
+    background: white;
+}
+
+.save-btn {
+    border: none;
+    background: #2e7d32;
+    color: white;
+}
+
+.save-btn:hover {
+    background: #1b5e20;
+}
+
+.cancel-btn:hover {
+    background: #f5f7f5;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .cancel-btn,
+    .save-btn {
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+
+.form-group small {
+    display: block;
+    margin-top: 7px;
+    color: #78909c;
+    font-size: 12px;
+}
+
+/* =========================================================
+   PROFILE IMAGE UPLOAD
+========================================================= */
+
+.profile-upload-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 25px;
+    background: #f8fbf8;
+    border: 1px solid #e1e8e2;
+    border-radius: 12px;
+}
+
+.profile-preview-wrapper {
+    flex-shrink: 0;
+}
+
+.profile-preview {
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    background: #e8f5e9;
+    border: 3px solid #c8e6c9;
+}
+
+.profile-upload-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.profile-upload-content label {
+    font-weight: 700;
+    color: #455a64;
+    font-size: 14px;
+}
+
+.profile-upload-content input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cfd8dc;
+    border-radius: 8px;
+    background: #ffffff;
+    cursor: pointer;
+}
+
+.profile-upload-content small {
+    color: #90a4ae;
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .profile-upload-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .profile-preview {
+        width: 85px;
+        height: 85px;
+    }
+}
+
+/* =========================================================
+   PROFILE IMAGE
+========================================================= */
+
+.profile-image-section {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    padding: 20px;
+    margin-bottom: 25px;
+
+    background: #f8fbf8;
+
+    border: 1px solid #e1e8e2;
+    border-radius: 14px;
+}
+
+
+.profile-preview-wrapper {
+    flex-shrink: 0;
+}
+
+
+.profile-preview {
+    width: 110px;
+    height: 110px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 4px solid #c8e6c9;
+
+    background: #e8f5e9;
+
+    display: block;
+}
+
+
+.profile-upload {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+
+.profile-upload label:first-child {
+    font-size: 14px;
+    font-weight: 700;
+    color: #37474f;
+}
+
+
+.profile-upload input[type="file"] {
+    width: 100%;
+
+    padding: 10px;
+
+    border: 1px solid #cfd8dc;
+
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    font-size: 13px;
+
+    cursor: pointer;
+}
+
+
+.profile-upload small {
+    color: #78909c;
+    font-size: 12px;
+}
+
+
+.remove-image {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+
+    gap: 7px;
+
+    margin-top: 5px;
+
+    color: #c62828 !important;
+
+    font-size: 13px !important;
+
+    font-weight: 600 !important;
+
+    cursor: pointer;
+}
+
+
+.remove-image input {
+    width: auto !important;
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .profile-image-section {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .profile-preview {
+        width: 100px;
+        height: 100px;
+    }
+
+}

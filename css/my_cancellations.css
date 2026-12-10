@@ -1,0 +1,1161 @@
+/* =====================================================
+   GLOWCARE - MY CANCELLATIONS
+===================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   MAIN CONTAINER
+===================================================== */
+
+.cancellation-container {
+
+    width: 100%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 45px 25px 70px;
+
+}
+
+
+/* =====================================================
+   PAGE HEADER
+===================================================== */
+
+.cancellation-header {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin-bottom: 35px;
+
+}
+
+
+.header-icon {
+
+    width: 65px;
+
+    height: 65px;
+
+    border-radius: 18px;
+
+    background: #edf7ee;
+
+    color: #2e7d32;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 29px;
+
+    flex-shrink: 0;
+
+}
+
+
+.cancellation-header h1 {
+
+    margin: 0 0 6px;
+
+    color: #205d28;
+
+    font-size: 32px;
+
+    font-weight: 750;
+
+}
+
+
+.cancellation-header p {
+
+    margin: 0;
+
+    color: #707870;
+
+    font-size: 15px;
+
+}
+
+
+/* =====================================================
+   SUMMARY GRID
+===================================================== */
+
+.summary-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 18px;
+
+    margin-bottom: 35px;
+
+}
+
+
+.summary-card {
+
+    min-height: 110px;
+
+    padding: 22px;
+
+    border-radius: 17px;
+
+    background: #ffffff;
+
+    border: 1px solid #e6eee7;
+
+    box-shadow:
+        0 8px 25px rgba(35, 75, 40, 0.07);
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+
+}
+
+
+.summary-card:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 14px 32px rgba(35, 75, 40, 0.11);
+
+}
+
+
+.summary-icon {
+
+    width: 48px;
+
+    height: 48px;
+
+    border-radius: 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 21px;
+
+    flex-shrink: 0;
+
+}
+
+
+.summary-card span {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #747b75;
+
+    font-size: 13px;
+
+}
+
+
+.summary-card strong {
+
+    display: block;
+
+    color: #263a29;
+
+    font-size: 25px;
+
+}
+
+
+/* Total */
+
+.total-card .summary-icon {
+
+    background: #edf7ee;
+
+    color: #2e7d32;
+
+}
+
+
+/* Pending */
+
+.pending-card .summary-icon {
+
+    background: #fff6df;
+
+    color: #a26d00;
+
+}
+
+
+/* Approved */
+
+.approved-card .summary-icon {
+
+    background: #eaf7ed;
+
+    color: #23833b;
+
+}
+
+
+/* Rejected */
+
+.rejected-card .summary-icon {
+
+    background: #fdecee;
+
+    color: #c0394e;
+
+}
+
+
+/* =====================================================
+   REQUEST SECTION
+===================================================== */
+
+.requests-section {
+
+    background: transparent;
+
+}
+
+
+.section-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 22px;
+
+}
+
+
+.section-header h2 {
+
+    margin: 0 0 5px;
+
+    color: #285f30;
+
+    font-size: 23px;
+
+    font-weight: 700;
+
+}
+
+
+.section-header h2 i {
+
+    margin-right: 7px;
+
+}
+
+
+.section-header p {
+
+    margin: 0;
+
+    color: #777;
+
+    font-size: 14px;
+
+}
+
+
+.back-orders-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 11px 17px;
+
+    border-radius: 10px;
+
+    background: #2e7d32;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    transition: 0.2s ease;
+
+}
+
+
+.back-orders-btn:hover {
+
+    background: #246629;
+
+    color: #ffffff;
+
+    transform: translateY(-1px);
+
+}
+
+
+/* =====================================================
+   CANCELLATION LIST
+===================================================== */
+
+.cancellation-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+}
+
+
+/* =====================================================
+   CANCELLATION CARD
+===================================================== */
+
+.cancellation-card {
+
+    background: #ffffff;
+
+    border: 1px solid #e3ebe4;
+
+    border-radius: 18px;
+
+    padding: 25px;
+
+    box-shadow:
+        0 8px 28px rgba(35, 70, 40, 0.07);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+
+}
+
+
+.cancellation-card:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 14px 35px rgba(35, 70, 40, 0.10);
+
+}
+
+
+/* =====================================================
+   CARD TOP
+===================================================== */
+
+.card-top {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding-bottom: 20px;
+
+    border-bottom: 1px solid #edf1ed;
+
+}
+
+
+.order-label {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #7a817b;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.5px;
+
+}
+
+
+.order-label i {
+
+    margin-right: 4px;
+
+}
+
+
+.order-info h3 {
+
+    margin: 0;
+
+    color: #245d2c;
+
+    font-size: 20px;
+
+    font-weight: 750;
+
+}
+
+
+/* =====================================================
+   STATUS BADGES
+===================================================== */
+
+.cancel-status {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 9px 14px;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+}
+
+
+/* Pending */
+
+.cancel-status.pending {
+
+    background: #fff5d8;
+
+    color: #966600;
+
+    border: 1px solid #f2dfaa;
+
+}
+
+
+/* Approved */
+
+.cancel-status.approved {
+
+    background: #eaf7ed;
+
+    color: #267a39;
+
+    border: 1px solid #c9e8d0;
+
+}
+
+
+/* Rejected */
+
+.cancel-status.rejected {
+
+    background: #fdecef;
+
+    color: #bd3047;
+
+    border: 1px solid #f1cbd2;
+
+}
+
+
+/* =====================================================
+   REQUEST DETAILS
+===================================================== */
+
+.request-details {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+
+    padding: 22px 0;
+
+}
+
+
+.detail-item {
+
+    min-width: 0;
+
+}
+
+
+.detail-item span {
+
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #7b827c;
+
+    font-size: 12px;
+
+}
+
+
+.detail-item span i {
+
+    margin-right: 5px;
+
+    color: #58925e;
+
+}
+
+
+.detail-item strong {
+
+    display: block;
+
+    color: #303a31;
+
+    font-size: 14px;
+
+    font-weight: 650;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* =====================================================
+   REASON BOX
+===================================================== */
+
+.reason-box {
+
+    padding: 16px 18px;
+
+    border-radius: 12px;
+
+    background: #f7faf7;
+
+    border: 1px solid #e6eee7;
+
+    margin-bottom: 18px;
+
+}
+
+
+.reason-box span {
+
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #37673d;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+}
+
+
+.reason-box span i {
+
+    margin-right: 5px;
+
+}
+
+
+.reason-box p {
+
+    margin: 0;
+
+    color: #555d57;
+
+    font-size: 14px;
+
+    line-height: 1.55;
+
+    word-break: break-word;
+
+}
+
+
+/* =====================================================
+   STATUS MESSAGE
+===================================================== */
+
+.status-message {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 13px;
+
+    padding: 15px 17px;
+
+    border-radius: 12px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.status-message > i {
+
+    font-size: 19px;
+
+    margin-top: 1px;
+
+}
+
+
+.status-message strong {
+
+    display: block;
+
+    margin-bottom: 4px;
+
+    font-size: 14px;
+
+}
+
+
+.status-message p {
+
+    margin: 0;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+
+}
+
+
+/* Pending message */
+
+.pending-message {
+
+    background: #fff9e9;
+
+    border: 1px solid #f1e1b5;
+
+    color: #806000;
+
+}
+
+
+.pending-message > i {
+
+    color: #b07a00;
+
+}
+
+
+/* Approved message */
+
+.approved-message {
+
+    background: #edf8ef;
+
+    border: 1px solid #cce6d1;
+
+    color: #286735;
+
+}
+
+
+.approved-message > i {
+
+    color: #2e7d32;
+
+}
+
+
+/* Rejected message */
+
+.rejected-message {
+
+    background: #fff0f2;
+
+    border: 1px solid #efcfd5;
+
+    color: #963143;
+
+}
+
+
+.rejected-message > i {
+
+    color: #c0394e;
+
+}
+
+
+/* =====================================================
+   CARD ACTIONS
+===================================================== */
+
+.card-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    padding-top: 2px;
+
+}
+
+
+.view-order-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 11px 17px;
+
+    border-radius: 10px;
+
+    background: #2e7d32;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: 650;
+
+    transition: 0.2s ease;
+
+}
+
+
+.view-order-btn:hover {
+
+    background: #246629;
+
+    color: #ffffff;
+
+    transform: translateY(-1px);
+
+}
+
+
+.cancelled-label {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    color: #2e7d32;
+
+    font-size: 13px;
+
+    font-weight: 650;
+
+}
+
+
+/* =====================================================
+   EMPTY STATE
+===================================================== */
+
+.empty-cancellations {
+
+    background: #ffffff;
+
+    border: 1px solid #e5ece6;
+
+    border-radius: 20px;
+
+    padding: 65px 25px;
+
+    text-align: center;
+
+    box-shadow:
+        0 8px 28px rgba(35, 70, 40, 0.06);
+
+}
+
+
+.empty-icon {
+
+    width: 75px;
+
+    height: 75px;
+
+    margin: 0 auto 18px;
+
+    border-radius: 50%;
+
+    background: #edf7ee;
+
+    color: #4d8c54;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 31px;
+
+}
+
+
+.empty-cancellations h3 {
+
+    margin: 0 0 8px;
+
+    color: #315e37;
+
+    font-size: 21px;
+
+}
+
+
+.empty-cancellations p {
+
+    margin: 0 auto 22px;
+
+    max-width: 480px;
+
+    color: #777;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+
+}
+
+
+.shop-orders-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 12px 20px;
+
+    border-radius: 10px;
+
+    background: #2e7d32;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 650;
+
+    transition: 0.2s ease;
+
+}
+
+
+.shop-orders-btn:hover {
+
+    background: #246629;
+
+    color: #ffffff;
+
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .summary-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+
+    .request-details {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .cancellation-container {
+
+        padding: 30px 15px 50px;
+
+    }
+
+
+    .cancellation-header {
+
+        align-items: flex-start;
+
+        gap: 12px;
+
+        margin-bottom: 25px;
+
+    }
+
+
+    .header-icon {
+
+        width: 52px;
+
+        height: 52px;
+
+        border-radius: 14px;
+
+        font-size: 23px;
+
+    }
+
+
+    .cancellation-header h1 {
+
+        font-size: 25px;
+
+    }
+
+
+    .cancellation-header p {
+
+        font-size: 13px;
+
+        line-height: 1.5;
+
+    }
+
+
+    .summary-grid {
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 12px;
+
+    }
+
+
+    .summary-card {
+
+        min-height: 90px;
+
+        padding: 15px;
+
+        gap: 10px;
+
+    }
+
+
+    .summary-icon {
+
+        width: 40px;
+
+        height: 40px;
+
+        border-radius: 11px;
+
+        font-size: 17px;
+
+    }
+
+
+    .summary-card span {
+
+        font-size: 11px;
+
+    }
+
+
+    .summary-card strong {
+
+        font-size: 21px;
+
+    }
+
+
+    .section-header {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+    }
+
+
+    .section-header h2 {
+
+        font-size: 20px;
+
+    }
+
+
+    .back-orders-btn {
+
+        width: 100%;
+
+    }
+
+
+    .cancellation-card {
+
+        padding: 18px;
+
+        border-radius: 15px;
+
+    }
+
+
+    .card-top {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 13px;
+
+    }
+
+
+    .order-info h3 {
+
+        font-size: 18px;
+
+    }
+
+
+    .cancel-status {
+
+        font-size: 12px;
+
+    }
+
+
+    .request-details {
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 18px 12px;
+
+    }
+
+
+    .card-actions {
+
+        align-items: stretch;
+
+        flex-direction: column;
+
+    }
+
+
+    .view-order-btn {
+
+        width: 100%;
+
+    }
+
+
+    .cancelled-label {
+
+        justify-content: center;
+
+    }
+
+}
+
+
+/* =====================================================
+   VERY SMALL MOBILE
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .summary-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .request-details {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}

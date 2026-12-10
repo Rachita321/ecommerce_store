@@ -1,0 +1,793 @@
+/* =========================================================
+   GLOWCARE ADMIN
+   CATEGORIES PAGE
+   Matches categories.php
+========================================================= */
+
+
+/* =========================================================
+   PAGE
+========================================================= */
+
+.content {
+    padding: 32px 36px;
+    background: #f5f9f6;
+    min-height: calc(100vh - 70px);
+}
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.page-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.page-header > div {
+    min-width: 0;
+}
+
+.page-header h1 {
+    margin: 0 0 7px;
+    color: #1d2935;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.page-header p {
+    margin: 0;
+    color: #7b8790;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   ADD CATEGORY BUTTON
+========================================================= */
+
+.add-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-height: 48px;
+    padding: 0 20px;
+
+    background: #2e7d32;
+    color: #ffffff;
+
+    border: 1px solid #2e7d32;
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    box-shadow: 0 4px 10px rgba(46, 125, 50, 0.12);
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.add-btn i {
+    font-size: 16px;
+}
+
+.add-btn:hover {
+    background: #256b29;
+    border-color: #256b29;
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(46, 125, 50, 0.16);
+}
+
+
+/* =========================================================
+   STATISTICS GRID
+========================================================= */
+
+.stats-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 22px;
+
+    margin-bottom: 26px;
+}
+
+
+/* =========================================================
+   STAT CARD
+========================================================= */
+
+.stat-card {
+    min-height: 110px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 20px 24px;
+
+    background: #ffffff;
+
+    border: 1px solid #e4ebe6;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 18px rgba(35, 75, 45, 0.045);
+}
+
+
+/* =========================================================
+   STAT ICON
+========================================================= */
+
+.stat-card > i {
+    width: 54px;
+    height: 54px;
+
+    min-width: 54px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 13px;
+
+    background: #edf8ef;
+
+    color: #2e7d32;
+
+    font-size: 22px;
+}
+
+
+/* Active */
+
+.stat-card.green > i {
+    background: #eaf7ec;
+    color: #2e7d32;
+}
+
+
+/* Hidden */
+
+.stat-card.red > i {
+    background: #fff0f0;
+    color: #e53935;
+}
+
+
+/* =========================================================
+   STAT TEXT
+========================================================= */
+
+.stat-card h2 {
+    margin: 0 0 5px;
+
+    color: #20303a;
+
+    font-size: 27px;
+    font-weight: 700;
+
+    line-height: 1;
+}
+
+.stat-card p {
+    margin: 0;
+
+    color: #7d888f;
+
+    font-size: 13px;
+    font-weight: 400;
+}
+
+
+/* =========================================================
+   SEARCH BOX
+========================================================= */
+
+.search-box {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    margin-bottom: 24px;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e9e4;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 4px 15px rgba(35, 75, 45, 0.035);
+}
+
+
+/* =========================================================
+   SEARCH INPUT
+========================================================= */
+
+.search-box input {
+    flex: 1;
+
+    width: 100%;
+    height: 54px;
+
+    padding: 0 18px;
+
+    border: none;
+    outline: none;
+
+    background: #ffffff;
+
+    color: #27332b;
+
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.search-box input::placeholder {
+    color: #a1aaa5;
+}
+
+.search-box input:focus {
+    background: #ffffff;
+}
+
+
+/* =========================================================
+   SEARCH BUTTON
+========================================================= */
+
+.search-box button {
+    width: 58px;
+    height: 50px;
+
+    margin-right: 4px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+
+    background: #eef8f0;
+
+    color: #2e7d32;
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.search-box button:hover {
+    background: #e1f2e4;
+    color: #256b29;
+}
+
+.search-box button i {
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   TABLE CARD
+========================================================= */
+
+.table-card {
+    width: 100%;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e9e4;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 5px 20px rgba(35, 75, 45, 0.045);
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.table-card table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    table-layout: auto;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.table-card thead {
+    background: #f7faf8;
+}
+
+.table-card th {
+    height: 55px;
+
+    padding: 0 22px;
+
+    color: #53615a;
+
+    border-bottom: 1px solid #e4ebe6;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    text-align: left;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   TABLE BODY
+========================================================= */
+
+.table-card td {
+    padding: 15px 22px;
+
+    border-bottom: 1px solid #edf1ee;
+
+    color: #4f5c55;
+
+    font-size: 12px;
+
+    vertical-align: middle;
+}
+
+
+/* Remove final border */
+
+.table-card tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =========================================================
+   TABLE ROW HOVER
+========================================================= */
+
+.table-card tbody tr {
+    transition:
+        background 0.15s ease;
+}
+
+.table-card tbody tr:hover {
+    background: #fbfdfb;
+}
+
+
+/* =========================================================
+   CATEGORY IMAGE
+========================================================= */
+
+.cat-img {
+    width: 58px;
+    height: 58px;
+
+    display: block;
+
+    object-fit: cover;
+
+    border-radius: 11px;
+
+    border: 1px solid #e1e8e3;
+
+    background: #f8faf8;
+}
+
+
+/* =========================================================
+   CATEGORY NAME
+========================================================= */
+
+.table-card td strong {
+    color: #1f2933;
+
+    font-size: 13px;
+    font-weight: 650;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.table-card td:nth-child(3) {
+    max-width: 300px;
+
+    color: #7c8781;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   PRODUCT COUNT
+========================================================= */
+
+.count {
+    min-width: 35px;
+    height: 34px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 10px;
+
+    border-radius: 9px;
+
+    background: #edf8ef;
+
+    border: 1px solid #d6ead9;
+
+    color: #2e7d32;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   STATUS BADGES
+========================================================= */
+
+.badge {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 70px;
+    height: 29px;
+
+    padding: 0 12px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: 700;
+}
+
+
+/* Active */
+
+.badge.active {
+    background: #eaf7ec;
+
+    border: 1px solid #d2ead5;
+
+    color: #21812a;
+}
+
+
+/* Hidden */
+
+.badge.hidden {
+    background: #fff0f0;
+
+    border: 1px solid #ffd9d9;
+
+    color: #d32f2f;
+}
+
+
+/* =========================================================
+   ACTION COLUMN
+========================================================= */
+
+.table-card td:last-child {
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   EDIT BUTTON
+========================================================= */
+
+.edit,
+.delete {
+    width: 38px;
+    height: 38px;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-right: 6px;
+
+    border-radius: 9px;
+
+    text-decoration: none;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* Edit */
+
+.edit {
+    background: #f0f8f1;
+
+    border: 1px solid #d5e8d8;
+
+    color: #2e7d32;
+}
+
+.edit:hover {
+    background: #e2f2e4;
+
+    border-color: #c4ddc8;
+
+    color: #256b29;
+
+    transform: translateY(-1px);
+}
+
+.edit i {
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   DELETE BUTTON
+========================================================= */
+
+.delete {
+    background: #fff3f3;
+
+    border: 1px solid #f5d7d7;
+
+    color: #e53935;
+
+    margin-right: 0;
+}
+
+.delete:hover {
+    background: #ffe7e7;
+
+    border-color: #efc2c2;
+
+    color: #c62828;
+
+    transform: translateY(-1px);
+}
+
+.delete i {
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   EMPTY TABLE
+========================================================= */
+
+.table-card td[colspan] {
+    padding: 45px 25px !important;
+
+    color: #89938d;
+
+    font-size: 13px;
+
+    text-align: center;
+}
+
+.table-card td[colspan] strong {
+    color: #2e7d32;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .content {
+        padding: 28px;
+    }
+
+    .stats-grid {
+        gap: 16px;
+    }
+
+    .stat-card {
+        padding: 18px;
+    }
+
+    .table-card {
+        overflow-x: auto;
+    }
+
+    .table-card table {
+        min-width: 850px;
+    }
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 850px) {
+
+    .content {
+        padding: 24px;
+    }
+
+    .page-header h1 {
+        font-size: 26px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .stat-card:last-child {
+        grid-column: span 2;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .content {
+        padding: 20px 16px;
+    }
+
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-bottom: 22px;
+    }
+
+    .page-header h1 {
+        font-size: 24px;
+    }
+
+    .page-header p {
+        font-size: 12px;
+    }
+
+    .add-btn {
+        width: 100%;
+        height: 45px;
+    }
+
+
+    /* Statistics */
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .stat-card {
+        min-height: 92px;
+    }
+
+    .stat-card:last-child {
+        grid-column: auto;
+    }
+
+
+    /* Search */
+
+    .search-box {
+        margin-bottom: 18px;
+    }
+
+    .search-box input {
+        height: 50px;
+        font-size: 12px;
+    }
+
+    .search-box button {
+        height: 46px;
+        width: 52px;
+    }
+
+
+    /* Table */
+
+    .table-card {
+        border-radius: 12px;
+        overflow-x: auto;
+    }
+
+    .table-card table {
+        min-width: 800px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 430px) {
+
+    .content {
+        padding: 18px 12px;
+    }
+
+    .page-header h1 {
+        font-size: 22px;
+    }
+
+    .page-header p {
+        font-size: 11px;
+    }
+
+    .stat-card {
+        padding: 16px;
+        gap: 14px;
+    }
+
+    .stat-card > i {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+        font-size: 19px;
+    }
+
+    .stat-card h2 {
+        font-size: 23px;
+    }
+
+    .stat-card p {
+        font-size: 11px;
+    }
+
+}

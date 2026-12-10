@@ -1,0 +1,532 @@
+/* =========================================================
+   GLOWCARE DELIVERY STATUS PAGE
+========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f8f5;
+    color: #37474f;
+}
+
+
+/* =========================================================
+   PAGE CONTAINER
+========================================================= */
+
+.page-container {
+    width: 100%;
+    max-width: 850px;
+    margin: 45px auto;
+    padding: 0 20px 50px;
+}
+
+
+/* =========================================================
+   MAIN CARD
+========================================================= */
+
+.status-card {
+    background: #ffffff;
+    border: 1px solid #e1e8e2;
+    border-radius: 18px;
+    padding: 32px;
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.page-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.header-icon {
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: #e8f5e9;
+    color: #2e7d32;
+    font-size: 25px;
+}
+
+.page-header h1 {
+    margin: 0 0 5px;
+    color: #1b5e20;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.page-header p {
+    margin: 0;
+    color: #78909c;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   ALERTS
+========================================================= */
+
+.alert {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 15px;
+    border-radius: 10px;
+    margin-bottom: 22px;
+    font-size: 14px;
+}
+
+.alert-error {
+    background: #ffebee;
+    color: #c62828;
+    border: 1px solid #ffcdd2;
+}
+
+.alert-success {
+    background: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #c8e6c9;
+}
+
+
+/* =========================================================
+   SECTION TITLE
+========================================================= */
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 14px;
+    color: #1b5e20;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.section-title i {
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   ORDER INFORMATION
+========================================================= */
+
+.order-section {
+    margin-bottom: 24px;
+}
+
+.order-info {
+    background: #f1f8f2;
+    border: 1px solid #dce9de;
+    border-radius: 12px;
+    padding: 8px 18px;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 12px 0;
+    border-bottom: 1px solid #dce9de;
+    font-size: 14px;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    color: #607d8b;
+    font-weight: 600;
+}
+
+.info-item strong {
+    color: #263238;
+    text-align: right;
+}
+
+.total {
+    color: #1b5e20 !important;
+}
+
+
+/* =========================================================
+   CURRENT STATUS
+========================================================= */
+
+.current-status-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: #e8f5e9;
+    border: 1px solid #c8e6c9;
+    border-radius: 12px;
+    padding: 17px 20px;
+    margin-bottom: 28px;
+}
+
+.small-label {
+    display: block;
+    margin-bottom: 5px;
+    color: #689f38;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.current-status-box strong {
+    color: #1b5e20;
+    font-size: 16px;
+}
+
+.current-status-box strong i {
+    margin-right: 5px;
+}
+
+.status-number {
+    color: #689f38;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   PROGRESS SECTION
+========================================================= */
+
+.progress-section {
+    margin: 5px 0 32px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+}
+
+.progress-line {
+    min-width: 690px;
+    display: grid;
+    grid-template-columns:
+        repeat(5, 1fr);
+    position: relative;
+}
+
+.progress-line::before {
+    content: "";
+    position: absolute;
+    top: 17px;
+    left: 9%;
+    right: 9%;
+    height: 2px;
+    background: #dce9de;
+    z-index: 0;
+}
+
+.progress-step {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+    color: #90a4ae;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.step-circle {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 2px solid #dce9de;
+    color: #90a4ae;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.progress-step.completed,
+.progress-step.active {
+    color: #2e7d32;
+}
+
+.progress-step.completed .step-circle {
+    background: #2e7d32;
+    border-color: #2e7d32;
+    color: #ffffff;
+}
+
+.progress-step.active .step-circle {
+    background: #e8f5e9;
+    border-color: #2e7d32;
+    color: #2e7d32;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.status-form {
+    border-top: 1px solid #edf1ee;
+    padding-top: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 8px;
+    color: #37474f;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.form-group label i {
+    color: #2e7d32;
+}
+
+.form-group select,
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    border: 1px solid #ccd8ce;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #37474f;
+    padding: 13px 14px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    transition:
+        border-color 0.2s,
+        box-shadow 0.2s;
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+.form-group textarea {
+    min-height: 105px;
+    resize: vertical;
+}
+
+.form-group select:focus,
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #2e7d32;
+    box-shadow:
+        0 0 0 3px rgba(46, 125, 50, 0.09);
+}
+
+.form-group small {
+    display: block;
+    margin-top: 6px;
+    color: #90a4ae;
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   FORM ACTIONS
+========================================================= */
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.back-btn,
+.update-btn {
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-radius: 9px;
+    padding: 12px 18px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+        background 0.2s,
+        border-color 0.2s,
+        color 0.2s,
+        transform 0.15s;
+}
+
+.back-btn {
+    flex: 0 0 130px;
+    background: #ffffff;
+    border: 1px solid #ccd8ce;
+    color: #546e7a;
+}
+
+.back-btn:hover {
+    background: #f5f8f5;
+    border-color: #aebdb1;
+    color: #37474f;
+}
+
+.update-btn {
+    flex: 1;
+    border: none;
+    background: #2e7d32;
+    color: #ffffff;
+}
+
+.update-btn:hover {
+    background: #1b5e20;
+    transform: translateY(-1px);
+}
+
+.update-btn:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   DELIVERED BOX
+========================================================= */
+
+.delivered-box {
+    margin-top: 10px;
+    padding: 35px 25px;
+    border: 1px solid #c8e6c9;
+    border-radius: 14px;
+    background: #f1f8f2;
+    text-align: center;
+}
+
+.delivered-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #e8f5e9;
+    color: #2e7d32;
+    font-size: 31px;
+}
+
+.delivered-box h2 {
+    margin: 0 0 8px;
+    color: #1b5e20;
+    font-size: 22px;
+}
+
+.delivered-box p {
+    max-width: 520px;
+    margin: 0 auto 12px;
+    color: #607d8b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.delivered-box > span {
+    display: block;
+    margin-bottom: 22px;
+    color: #78909c;
+    font-size: 13px;
+}
+
+.delivered-back {
+    display: inline-flex;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .page-container {
+        margin: 25px auto;
+        padding: 0 12px 35px;
+    }
+
+    .status-card {
+        padding: 22px 18px;
+        border-radius: 14px;
+    }
+
+    .page-header {
+        align-items: flex-start;
+    }
+
+    .header-icon {
+        width: 46px;
+        height: 46px;
+        border-radius: 11px;
+        font-size: 21px;
+    }
+
+    .page-header h1 {
+        font-size: 22px;
+    }
+
+    .page-header p {
+        line-height: 1.5;
+    }
+
+    .info-item {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .info-item strong {
+        text-align: left;
+    }
+
+    .current-status-box {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .progress-section {
+        margin-left: -5px;
+        margin-right: -5px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .back-btn,
+    .update-btn {
+        width: 100%;
+        flex: auto;
+    }
+
+}

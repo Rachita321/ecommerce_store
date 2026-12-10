@@ -1,0 +1,442 @@
+/* =========================================================
+   GLOWCARE ADMIN - ADD PRODUCT
+========================================================= */
+
+.form-card {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+}
+
+/* =========================================================
+   PAGE TITLE
+========================================================= */
+
+.form-card h1 {
+    margin: 0 0 28px;
+    color: #1b5e20;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.form-card h2 {
+    margin: 30px 0 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #2e7d32;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.form-card h2:first-of-type {
+    margin-top: 0;
+}
+
+/* =========================================================
+   LABELS
+========================================================= */
+
+.form-card label {
+    display: block;
+    margin: 0 0 7px;
+    color: #374151;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* =========================================================
+   INPUTS
+========================================================= */
+
+.form-card input[type="text"],
+.form-card input[type="number"],
+.form-card input[type="file"],
+.form-card select,
+.form-card textarea {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 18px;
+    padding: 11px 13px;
+    border: 1px solid #d1d5db;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #1f2937;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.form-card input[type="text"]:focus,
+.form-card input[type="number"]:focus,
+.form-card input[type="file"]:focus,
+.form-card select:focus,
+.form-card textarea:focus {
+    border-color: #2e7d32;
+    box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.10);
+}
+
+.form-card textarea {
+    min-height: 100px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.form-card input::placeholder,
+.form-card textarea::placeholder {
+    color: #9ca3af;
+}
+
+/* =========================================================
+   FILE INPUT
+========================================================= */
+
+.form-card input[type="file"] {
+    padding: 9px;
+    cursor: pointer;
+}
+
+.form-card input[type="file"]::file-selector-button {
+    margin-right: 10px;
+    padding: 8px 13px;
+    border: none;
+    border-radius: 7px;
+    background: #e8f5e9;
+    color: #1b5e20;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.form-card input[type="file"]::file-selector-button:hover {
+    background: #c8e6c9;
+}
+
+/* =========================================================
+   SMALL HELP TEXT
+========================================================= */
+
+.form-card small {
+    display: block;
+    margin-top: -10px;
+    margin-bottom: 18px;
+    color: #6b7280;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* =========================================================
+   PRODUCT TYPE
+========================================================= */
+
+.product-type-options {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 25px;
+}
+
+.type-option {
+    flex: 1;
+    display: flex !important;
+    align-items: center;
+    gap: 10px;
+    margin: 0 !important;
+    padding: 15px 18px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    background: #ffffff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.type-option:hover {
+    border-color: #66bb6a;
+    background: #f7fff8;
+}
+
+.type-option input[type="radio"] {
+    width: 17px;
+    height: 17px;
+    margin: 0;
+    accent-color: #2e7d32;
+    cursor: pointer;
+}
+
+.type-option span {
+    color: #374151;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* =========================================================
+   PRODUCT SECTIONS
+========================================================= */
+
+.product-section {
+    margin-top: 10px;
+    padding: 22px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #fafafa;
+}
+
+.product-section h2 {
+    margin-top: 0;
+}
+
+.variant-help {
+    margin: -5px 0 20px;
+    color: #6b7280;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* =========================================================
+   VARIANT CARD
+========================================================= */
+
+.variant-card {
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #d7e8d9;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.variant-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.variant-header h3 {
+    margin: 0;
+    color: #1b5e20;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* =========================================================
+   VARIANT GRID
+========================================================= */
+
+.variant-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 18px;
+}
+
+.variant-grid > div {
+    min-width: 0;
+}
+
+/* =========================================================
+   VARIANT IMAGES
+========================================================= */
+
+.variant-images {
+    margin-top: 5px;
+    padding: 17px;
+    border: 1px dashed #a5d6a7;
+    border-radius: 10px;
+    background: #f8fff9;
+}
+
+.variant-images label {
+    color: #1b5e20;
+}
+
+.variant-images input[type="file"] {
+    margin-bottom: 8px;
+}
+
+/* =========================================================
+   ADD VARIANT BUTTON
+========================================================= */
+
+.add-variant-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 3px;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 9px;
+    background: #2e7d32;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.add-variant-btn:hover {
+    background: #1b5e20;
+    transform: translateY(-1px);
+}
+
+/* =========================================================
+   REMOVE VARIANT BUTTON
+========================================================= */
+
+.remove-variant-btn {
+    padding: 7px 12px;
+    border: 1px solid #fecaca;
+    border-radius: 7px;
+    background: #fff5f5;
+    color: #dc2626;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.remove-variant-btn:hover {
+    border-color: #dc2626;
+    background: #dc2626;
+    color: #ffffff;
+}
+
+/* =========================================================
+   ERROR MESSAGE
+========================================================= */
+
+.error-message {
+    margin-bottom: 22px;
+    padding: 12px 15px;
+    border: 1px solid #fecaca;
+    border-radius: 9px;
+    background: #fef2f2;
+    color: #b91c1c;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.buttons button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 9px;
+    background: #2e7d32;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.buttons button:hover {
+    background: #1b5e20;
+    transform: translateY(-1px);
+}
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 20px;
+    border: 1px solid #d1d5db;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #374151;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+    border-color: #9ca3af;
+    background: #f9fafb;
+    color: #111827;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .form-card {
+        padding: 25px;
+    }
+
+    .variant-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-type-options {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .form-card {
+        padding: 18px;
+        border-radius: 12px;
+    }
+
+    .form-card h1 {
+        font-size: 24px;
+        margin-bottom: 22px;
+    }
+
+    .form-card h2 {
+        font-size: 18px;
+    }
+
+    .product-section {
+        padding: 15px;
+    }
+
+    .variant-card {
+        padding: 15px;
+    }
+
+    .variant-header {
+        align-items: flex-start;
+    }
+
+    .buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .buttons button,
+    .back-btn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

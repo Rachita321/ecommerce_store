@@ -1,0 +1,685 @@
+/* =========================================
+   GLOWCARE ADMIN - USERS
+========================================= */
+
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.page-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+
+}
+
+
+.page-header h1 {
+
+    margin: 0;
+
+    color: #2e7d32;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+}
+
+
+.page-header p {
+
+    margin-top: 6px;
+
+    color: #777;
+
+    font-size: 14px;
+
+}
+
+
+/* =========================================
+   USER COUNT
+========================================= */
+
+.user-count {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5eee5;
+
+    border-radius: 12px;
+
+    padding: 12px 18px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+
+}
+
+
+.user-count i {
+
+    width: 38px;
+
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #e8f5e9;
+
+    color: #2e7d32;
+
+    border-radius: 10px;
+
+    font-size: 19px;
+
+}
+
+
+.user-count span {
+
+    font-size: 20px;
+
+    font-weight: 700;
+
+    color: #222;
+
+}
+
+
+.user-count small {
+
+    color: #777;
+
+    font-size: 12px;
+
+}
+
+
+/* =========================================
+   SEARCH BOX
+========================================= */
+
+.search-box {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 25px;
+
+    background: #ffffff;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    border: 1px solid #e5eee5;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,.04);
+
+}
+
+
+.search-input {
+
+    flex: 1;
+
+    position: relative;
+
+}
+
+
+.search-input i {
+
+    position: absolute;
+
+    left: 15px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #888;
+
+    font-size: 16px;
+
+}
+
+
+.search-input input {
+
+    width: 100%;
+
+    height: 45px;
+
+    padding: 0 15px 0 43px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    font-size: 14px;
+
+    box-sizing: border-box;
+
+    transition: .2s;
+
+}
+
+
+.search-input input:focus {
+
+    border-color: #2e7d32;
+
+    box-shadow: 0 0 0 3px rgba(46,125,50,.08);
+
+}
+
+
+/* =========================================
+   SEARCH BUTTON
+========================================= */
+
+.search-btn {
+
+    height: 45px;
+
+    padding: 0 20px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #2e7d32;
+
+    color: #fff;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    transition: .2s;
+
+}
+
+
+.search-btn:hover {
+
+    background: #256b2a;
+
+    transform: translateY(-1px);
+
+}
+
+
+/* =========================================
+   CLEAR BUTTON
+========================================= */
+
+.clear-btn {
+
+    height: 45px;
+
+    padding: 0 16px;
+
+    border-radius: 8px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    text-decoration: none;
+
+    background: #f5f5f5;
+
+    color: #555;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition: .2s;
+
+}
+
+
+.clear-btn:hover {
+
+    background: #eeeeee;
+
+    color: #222;
+
+}
+
+
+/* =========================================
+   TABLE CARD
+========================================= */
+
+.table-card {
+
+    width: 100%;
+
+    background: #ffffff;
+
+    border-radius: 14px;
+
+    overflow-x: auto;
+
+    border: 1px solid #e5eee5;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+
+}
+
+
+/* =========================================
+   TABLE
+========================================= */
+
+.table-card table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 900px;
+
+}
+
+
+.table-card th {
+
+    background: #f4faf4;
+
+    color: #356b39;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    text-align: left;
+
+    padding: 16px;
+
+    border-bottom: 1px solid #e4ece4;
+
+}
+
+
+.table-card td {
+
+    padding: 15px 16px;
+
+    border-bottom: 1px solid #eeeeee;
+
+    color: #444;
+
+    font-size: 14px;
+
+    vertical-align: middle;
+
+}
+
+
+.table-card tbody tr {
+
+    transition: .2s;
+
+}
+
+
+.table-card tbody tr:hover {
+
+    background: #fafffa;
+
+}
+
+
+.table-card tbody tr:last-child td {
+
+    border-bottom: none;
+
+}
+
+
+/* =========================================
+   USER ID
+========================================= */
+
+.user-id {
+
+    color: #777;
+
+    font-weight: 600;
+
+}
+
+
+/* =========================================
+   USER NAME
+========================================= */
+
+.user-name {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+
+.user-avatar {
+
+    width: 38px;
+
+    height: 38px;
+
+    border-radius: 50%;
+
+    background: #e8f5e9;
+
+    color: #2e7d32;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-weight: 700;
+
+    font-size: 15px;
+
+}
+
+
+.user-name strong {
+
+    color: #222;
+
+    font-weight: 600;
+
+}
+
+
+/* =========================================
+   EMAIL
+========================================= */
+
+.email {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    color: #555;
+
+}
+
+
+.email i {
+
+    color: #2e7d32;
+
+}
+
+
+/* =========================================
+   PHONE
+========================================= */
+
+.phone {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    color: #555;
+
+}
+
+
+.phone i {
+
+    color: #2e7d32;
+
+}
+
+
+/* =========================================
+   ADDRESS
+========================================= */
+
+.address {
+
+    display: block;
+
+    max-width: 180px;
+
+    line-height: 1.5;
+
+    color: #555;
+
+}
+
+
+/* =========================================
+   NOT AVAILABLE
+========================================= */
+
+.not-available {
+
+    color: #aaa;
+
+    font-size: 13px;
+
+    font-style: italic;
+
+}
+
+
+/* =========================================
+   DELETE BUTTON
+========================================= */
+
+.delete-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    padding: 8px 12px;
+
+    border-radius: 7px;
+
+    text-decoration: none;
+
+    background: #fff0f0;
+
+    color: #d32f2f;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    transition: .2s;
+
+}
+
+
+.delete-btn:hover {
+
+    background: #d32f2f;
+
+    color: #fff;
+
+}
+
+
+/* =========================================
+   NO USERS
+========================================= */
+
+.no-users {
+
+    text-align: center;
+
+    padding: 60px 20px !important;
+
+    color: #777;
+
+}
+
+
+.no-users > i {
+
+    display: block;
+
+    font-size: 45px;
+
+    color: #bdbdbd;
+
+    margin-bottom: 15px;
+
+}
+
+
+.no-users h3 {
+
+    margin: 0 0 7px;
+
+    color: #444;
+
+    font-size: 18px;
+
+}
+
+
+.no-users p {
+
+    margin: 0 0 18px;
+
+    color: #888;
+
+}
+
+
+.clear-search {
+
+    display: inline-block;
+
+    padding: 9px 16px;
+
+    background: #2e7d32;
+
+    color: #fff;
+
+    text-decoration: none;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+
+.clear-search:hover {
+
+    background: #256b2a;
+
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+
+    .page-header {
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+        flex-direction: column;
+
+    }
+
+
+    .user-count {
+
+        width: 100%;
+
+        box-sizing: border-box;
+
+    }
+
+
+    .search-box {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+
+    .search-btn,
+    .clear-btn {
+
+        justify-content: center;
+
+    }
+
+
+    .table-card {
+
+        overflow-x: auto;
+
+    }
+
+}

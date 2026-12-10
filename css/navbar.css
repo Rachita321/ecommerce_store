@@ -1,0 +1,1346 @@
+/* =========================================================
+   GLOWCARE NAVBAR
+   navbar.css
+========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+    background: #f8faf8;
+}
+
+
+/* =========================================================
+   TOP BAR
+========================================================= */
+
+.top-bar {
+    width: 100%;
+
+    background: #145A32;
+
+    color: #ffffff;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 500;
+}
+
+.top-container {
+    width: 100%;
+    max-width: 1500px;
+
+    min-height: 34px;
+
+    margin: 0 auto;
+
+    padding: 7px 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 45px;
+}
+
+.top-container span {
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   MAIN HEADER
+========================================================= */
+
+.main-header {
+    position: sticky;
+
+    top: 0;
+
+    z-index: 999;
+
+    width: 100%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1B5E20,
+            #2E7D32
+        );
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.header-container {
+    width: 100%;
+
+    max-width: 1600px;
+
+    min-height: 82px;
+
+    margin: 0 auto;
+
+    padding: 15px 25px;
+
+    display: grid;
+
+    grid-template-columns: auto 1fr auto;
+
+    align-items: center;
+
+    gap: 30px;
+}
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.logo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    flex-shrink: 0;
+
+    text-decoration: none;
+}
+
+.logo:hover {
+    text-decoration: none;
+}
+
+.logo img {
+    display: block;
+
+    width: 52px;
+    height: 52px;
+
+    padding: 5px;
+
+    background: #ffffff;
+
+    border-radius: 50%;
+
+    object-fit: contain;
+}
+
+.logo-text {
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+.logo-text h2 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    line-height: 1;
+}
+
+.logo-text p {
+    margin: 4px 0 0;
+
+    color: #E8F5E9;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 9px;
+
+    font-weight: 500;
+
+    letter-spacing: 1.2px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   MAIN NAVIGATION
+========================================================= */
+
+.main-nav {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 18px;
+
+    min-width: 0;
+}
+
+
+/* =========================================================
+   NORMAL NAV LINKS
+========================================================= */
+
+.main-nav > a {
+    position: relative;
+
+    min-height: 42px;
+
+    padding: 0 8px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 6px;
+
+    color: #ffffff;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    transition:
+        color 0.25s ease;
+}
+
+
+/* =========================================================
+   NAVIGATION UNDERLINE
+========================================================= */
+
+.main-nav > a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 8px;
+
+    right: 8px;
+
+    bottom: 2px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    transition:
+        width 0.25s ease;
+}
+
+.main-nav > a:hover::after {
+    width: calc(100% - 16px);
+}
+
+.main-nav > a:hover {
+    color: #E8F5E9;
+}
+
+.main-nav > a i {
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   SHOP MENU
+========================================================= */
+
+.shop-menu {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    z-index: 10000;
+}
+
+
+/* =========================================================
+   SHOP BUTTON
+========================================================= */
+
+.main-nav .shop-menu .shop-btn {
+    position: relative;
+
+    min-height: 42px;
+
+    height: 42px;
+
+    padding: 0 8px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 6px;
+
+    background: transparent !important;
+
+    border: none;
+
+    border-radius: 0;
+
+    color: #ffffff !important;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    cursor: pointer;
+
+    outline: none;
+
+    box-shadow: none;
+
+    transition:
+        color 0.25s ease;
+}
+
+.main-nav .shop-menu .shop-btn:hover,
+.main-nav .shop-menu .shop-btn:focus,
+.main-nav .shop-menu .shop-btn:active {
+    background: transparent !important;
+
+    color: #E8F5E9 !important;
+
+    outline: none;
+
+    box-shadow: none;
+}
+
+
+/* Shop icon */
+
+.main-nav .shop-menu .shop-btn > i:first-child {
+    font-size: 14px;
+
+    color: inherit;
+}
+
+
+/* =========================================================
+   SHOP UNDERLINE
+========================================================= */
+
+.main-nav .shop-menu .shop-btn::after {
+    content: "";
+
+    position: absolute;
+
+    left: 8px;
+
+    right: 8px;
+
+    bottom: 2px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    transition:
+        width 0.25s ease;
+}
+
+.main-nav .shop-menu .shop-btn:hover::after {
+    width: calc(100% - 16px);
+}
+
+
+/* =========================================================
+   SHOP ARROW
+========================================================= */
+
+.main-nav .shop-menu .shop-arrow {
+    font-size: 10px !important;
+
+    color: inherit !important;
+
+    transition:
+        transform 0.25s ease;
+}
+
+.shop-menu.active .shop-arrow {
+    transform: rotate(180deg);
+}
+
+
+/* =========================================================
+   SHOP DROPDOWN
+========================================================= */
+
+.shop-dropdown {
+    position: absolute;
+
+    top: calc(100% + 12px);
+
+    left: 50%;
+
+    width: 270px;
+
+    padding: 7px;
+
+    transform:
+        translateX(-50%);
+
+    background: #ffffff;
+
+    border: 1px solid #E1E9E2;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 18px 45px rgba(0, 0, 0, 0.20);
+
+    overflow: hidden;
+
+    z-index: 10001;
+
+    display: none;
+}
+
+.shop-menu.active .shop-dropdown {
+    display: block;
+}
+
+
+/* =========================================================
+   SHOP DROPDOWN LINKS
+========================================================= */
+
+.shop-dropdown a {
+    width: 100%;
+
+    min-height: 58px;
+
+    padding: 10px 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    background: #ffffff;
+
+    color: #333333;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    text-decoration: none;
+
+    border-radius: 9px;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        padding-left 0.2s ease;
+}
+
+.shop-dropdown a:hover {
+    background: #F4F9F4;
+
+    color: #2E7D32;
+
+    padding-left: 19px;
+}
+
+
+/* Dropdown icon */
+
+.shop-dropdown a i {
+    width: 34px;
+
+    height: 34px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #F1F8F2;
+
+    color: #2E7D32;
+
+    border-radius: 9px;
+
+    font-size: 15px;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.shop-dropdown a:hover i {
+    background: #2E7D32;
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   SKIN CARE FINDER
+========================================================= */
+
+.shop-dropdown .finder-link {
+    margin-top: 4px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #F1F8F2,
+            #ffffff
+        );
+}
+
+.shop-dropdown .finder-link i {
+    background: #E8F5E9;
+
+    color: #1B5E20;
+}
+
+.shop-dropdown .finder-link:hover {
+    background: #E8F5E9;
+
+    color: #1B5E20;
+}
+
+.shop-dropdown .finder-link:hover i {
+    background: #1B5E20;
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   RIGHT SIDE
+========================================================= */
+
+.header-right {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 7px;
+
+    min-width: 0;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   COMMON HEADER BUTTON
+========================================================= */
+
+.header-cart-btn,
+.header-buy-later-btn,
+.header-login-btn,
+.header-register-btn,
+.header-admin-btn {
+    height: 44px;
+
+    padding: 0 13px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    border-radius: 10px;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+/* =========================================================
+   CART
+========================================================= */
+
+.header-cart-btn {
+    background: #256A23;
+
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.header-cart-btn:hover {
+    background: #ffffff;
+
+    color: #2E7D32;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   BUY LATER
+========================================================= */
+
+.header-buy-later-btn {
+    background: #256A23;
+
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.header-buy-later-btn:hover {
+    background: #ffffff;
+
+    color: #2E7D32;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   LOGIN
+========================================================= */
+
+.header-login-btn {
+    background: transparent;
+
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.header-login-btn:hover {
+    background: #ffffff;
+
+    color: #2E7D32;
+}
+
+
+/* =========================================================
+   REGISTER
+========================================================= */
+
+.header-register-btn {
+    background: #1F6D22;
+
+    color: #ffffff;
+
+    border: 1px solid #1F6D22;
+}
+
+.header-register-btn:hover {
+    background: #ffffff;
+
+    color: #2E7D32;
+
+    border-color: #ffffff;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   ADMIN
+========================================================= */
+
+.header-admin-btn {
+    background: transparent;
+
+    color: #ffffff;
+
+    border: 1px solid #ffffff;
+}
+
+.header-admin-btn:hover {
+    background: #ffffff;
+
+    color: #2E7D32;
+}
+
+
+/* =========================================================
+   USER MENU
+========================================================= */
+
+.user-menu {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    z-index: 10000;
+}
+
+
+/* =========================================================
+   USER BUTTON
+========================================================= */
+
+.user-btn {
+    height: 44px;
+
+    min-width: 145px;
+
+    max-width: 180px;
+
+    padding: 0 12px 0 7px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    background: #ffffff;
+
+    color: #2E7D32;
+
+    border: 1px solid #ffffff;
+
+    border-radius: 10px;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    position: relative;
+
+    z-index: 10002;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease;
+}
+
+.user-btn:hover {
+    background: #E8F5E9;
+
+    color: #1B5E20;
+
+    border-color: #E8F5E9;
+}
+
+.user-btn:focus {
+    outline: none;
+}
+
+
+/* =========================================================
+   USER ICON
+========================================================= */
+
+.user-btn-icon {
+    width: 29px;
+
+    height: 29px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #E8F5E9;
+
+    color: #2E7D32;
+
+    border-radius: 50%;
+}
+
+.user-btn-icon i {
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   USER NAME
+========================================================= */
+
+.user-name {
+    max-width: 95px;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   USER ARROW
+========================================================= */
+
+.user-arrow {
+    font-size: 10px;
+
+    transition:
+        transform 0.25s ease;
+}
+
+.user-menu.active .user-arrow {
+    transform: rotate(180deg);
+}
+
+
+/* =========================================================
+   USER DROPDOWN
+========================================================= */
+
+.user-dropdown {
+    position: absolute;
+
+    top: calc(100% + 10px);
+
+    right: 0;
+
+    width: 270px;
+
+    padding: 7px;
+
+    background: #ffffff;
+
+    border: 1px solid #E1E9E2;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 18px 45px rgba(0, 0, 0, 0.20);
+
+    overflow: hidden;
+
+    z-index: 10001;
+
+    display: none;
+}
+
+.user-menu.active .user-dropdown {
+    display: block;
+}
+
+
+/* =========================================================
+   USER DROPDOWN LINKS
+========================================================= */
+
+.user-dropdown a {
+    width: 100%;
+
+    min-height: 58px;
+
+    padding: 10px 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    background: #ffffff;
+
+    color: #333333;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    text-decoration: none;
+
+    border-radius: 9px;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        padding-left 0.2s ease;
+}
+
+.user-dropdown a:hover {
+    background: #F4F9F4;
+
+    color: #2E7D32;
+
+    padding-left: 19px;
+}
+
+
+/* =========================================================
+   USER DROPDOWN ICON
+========================================================= */
+
+.user-dropdown a i {
+    width: 34px;
+
+    height: 34px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #F1F8F2;
+
+    color: #2E7D32;
+
+    border-radius: 9px;
+
+    font-size: 15px;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.user-dropdown a:hover i {
+    background: #2E7D32;
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   LOGOUT
+========================================================= */
+
+.user-dropdown .logout-link {
+    margin-top: 4px;
+
+    border-top: 1px solid #EEEEEE;
+
+    border-radius: 0 0 9px 9px;
+
+    color: #B42318;
+}
+
+.user-dropdown .logout-link i {
+    background: #FFF1F0;
+
+    color: #B42318;
+}
+
+.user-dropdown .logout-link:hover {
+    background: #FFF5F4;
+
+    color: #B42318;
+}
+
+.user-dropdown .logout-link:hover i {
+    background: #B42318;
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+.main-nav > a:focus-visible,
+.shop-btn:focus-visible,
+.header-right a:focus-visible,
+.user-btn:focus-visible {
+    outline: 2px solid #ffffff;
+
+    outline-offset: 3px;
+}
+
+
+/* =========================================================
+   LARGE TABLET
+========================================================= */
+
+@media (max-width: 1250px) {
+
+    .header-container {
+        padding-left: 20px;
+        padding-right: 20px;
+
+        gap: 18px;
+    }
+
+    .main-nav {
+        gap: 10px;
+    }
+
+    .main-nav > a,
+    .main-nav .shop-menu .shop-btn {
+        padding-left: 6px;
+        padding-right: 6px;
+
+        font-size: 12px;
+    }
+
+    .header-cart-btn,
+    .header-buy-later-btn {
+        padding: 0 9px;
+    }
+
+    .header-admin-btn {
+        display: none;
+    }
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1050px) {
+
+    .logo-text p {
+        display: none;
+    }
+
+    .logo-text h2 {
+        font-size: 25px;
+    }
+
+    .logo img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .header-cart-btn span,
+    .header-buy-later-btn span {
+        display: none;
+    }
+
+    .header-cart-btn,
+    .header-buy-later-btn {
+        width: 40px;
+
+        padding: 0;
+    }
+
+    .header-cart-btn i,
+    .header-buy-later-btn i {
+        font-size: 17px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .top-container {
+        min-height: 32px;
+
+        padding: 7px 15px;
+
+        gap: 18px;
+
+        font-size: 10px;
+    }
+
+    .header-container {
+        min-height: auto;
+
+        padding: 14px 15px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 13px;
+    }
+
+    .logo {
+        justify-content: center;
+    }
+
+    .logo img {
+        width: 46px;
+        height: 46px;
+    }
+
+    .logo-text h2 {
+        font-size: 25px;
+    }
+
+    .logo-text p {
+        display: block;
+
+        font-size: 8px;
+    }
+
+    .main-nav {
+        width: 100%;
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 12px 20px;
+    }
+
+    .main-nav > a,
+    .main-nav .shop-menu .shop-btn {
+        min-height: 36px;
+
+        font-size: 12px;
+    }
+
+    .header-right {
+        width: 100%;
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 7px;
+    }
+
+    .header-cart-btn,
+    .header-buy-later-btn,
+    .header-login-btn,
+    .header-register-btn {
+        height: 40px;
+
+        padding: 0 11px;
+
+        font-size: 10px;
+    }
+
+    .header-admin-btn {
+        display: none;
+    }
+
+    .user-btn {
+        height: 40px;
+
+        min-width: 145px;
+    }
+
+
+    /* -----------------------------------------------------
+       MOBILE SHOP DROPDOWN
+    ----------------------------------------------------- */
+
+    .shop-dropdown {
+        top: calc(100% + 8px);
+
+        left: 50%;
+
+        width: 260px;
+
+        transform:
+            translateX(-50%);
+    }
+
+
+    /* -----------------------------------------------------
+       MOBILE USER DROPDOWN
+    ----------------------------------------------------- */
+
+    .user-dropdown {
+        top: calc(100% + 8px);
+
+        right: 50%;
+
+        width: 260px;
+
+        transform:
+            translateX(50%);
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .top-container {
+        min-height: 30px;
+
+        padding: 6px 10px;
+
+        gap: 5px;
+
+        flex-direction: column;
+
+        font-size: 9px;
+    }
+
+    .header-container {
+        padding: 12px 10px;
+    }
+
+    .logo img {
+        width: 43px;
+        height: 43px;
+    }
+
+    .logo-text h2 {
+        font-size: 23px;
+    }
+
+    .logo-text p {
+        font-size: 7px;
+    }
+
+    .main-nav {
+        gap: 8px 14px;
+    }
+
+    .main-nav > a,
+    .main-nav .shop-menu .shop-btn {
+        padding: 0 5px;
+
+        font-size: 11px;
+    }
+
+    .main-nav > a i,
+    .main-nav .shop-menu .shop-btn > i:first-child {
+        font-size: 13px;
+    }
+
+    .header-right {
+        gap: 5px;
+    }
+
+    .header-cart-btn,
+    .header-buy-later-btn {
+        width: 38px;
+
+        padding: 0;
+    }
+
+    .header-login-btn,
+    .header-register-btn {
+        padding: 0 9px;
+
+        font-size: 9px;
+    }
+
+    .user-btn {
+        min-width: 130px;
+
+        padding: 0 8px;
+    }
+
+    .user-name {
+        max-width: 75px;
+    }
+
+    .shop-dropdown,
+    .user-dropdown {
+        width: 250px;
+    }
+}
+
+/* =========================================================
+   FIX FOR SHOP ARROW WHITE CIRCLE
+========================================================= */
+
+.main-header .shop-btn .shop-arrow {
+    background: transparent !important;
+    width: auto !important;
+    height: auto !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    margin-left: 6px !important;
+    box-shadow: none !important;
+    color: #ffffff !important; /* Forces it to stay white */
+    font-size: 12px !important; /* Keeps the arrow small */
+    display: inline-block !important;
+    transform: none !important; /* Prevents weird rotations */
+    transition: transform 0.3s ease !important;
+}
+
+/* Optional: Rotate the arrow when the dropdown is open */
+.main-header .shop-menu.active .shop-btn .shop-arrow {
+    transform: rotate(180deg) !important;
+}

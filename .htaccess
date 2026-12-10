@@ -1,0 +1,39 @@
+# =========================================================
+# GLOWCARE — APACHE CONFIGURATION
+# =========================================================
+
+# Disable directory listing
+Options -Indexes
+
+# Hide Apache version
+ServerSignature Off
+
+# =========================================================
+# PROTECT SENSITIVE FILES
+# =========================================================
+
+<FilesMatch "^(composer\.(json|lock)|\.env|\.gitignore|hash\.php|test\.php)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# =========================================================
+# PROTECT INTERNAL FOLDERS
+# =========================================================
+
+RewriteEngine On
+
+RewriteRule ^includes/ - [F,L]
+RewriteRule ^classes/ - [F,L]
+RewriteRule ^php/db\.php$ - [F,L]
+
+# =========================================================
+# SECURITY HEADERS
+# =========================================================
+
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

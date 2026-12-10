@@ -1,0 +1,162 @@
+/* =========================================================
+   GLOWCARE - WHY CHOOSE US (PREMIUM CARDS)
+========================================================= */
+
+.why-us {
+    --gc-dark: #111814;
+    --gc-green: #275e3d;
+    --gc-bg: #f4f7f5;
+    --gc-card-bg: #ffffff;
+    --gc-text: #5c6b63;
+    --gc-accent: #c5a880; /* Soft gold for icons */
+    
+    padding: 100px 5% !important;
+    background-color: var(--gc-bg) !important;
+}
+
+.why-us .why-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- Section Header --- */
+.why-us .section-header {
+    text-align: center !important;
+    margin-bottom: 60px !important;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.why-us .section-header h2 {
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 2.4rem !important;
+    color: var(--gc-dark) !important;
+    margin-bottom: 15px !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.5px !important;
+}
+
+.why-us .section-header .highlight {
+    color: var(--gc-green) !important;
+    position: relative;
+    display: inline-block;
+}
+
+.why-us .section-header .highlight::after {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background-color: rgba(39, 94, 61, 0.15);
+    z-index: -1;
+}
+
+.why-us .section-header p {
+    font-family: 'Poppins', sans-serif !important;
+    color: var(--gc-text) !important;
+    font-size: 1.05rem !important;
+    line-height: 1.7 !important;
+    margin: 0 auto !important;
+}
+
+/* --- Grid Layout --- */
+.why-us .feature-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 25px !important;
+    margin-top: 40px !important;
+}
+
+@media (max-width: 992px) {
+    .why-us .feature-grid { grid-template-columns: repeat(2, 1fr) !important; }
+}
+@media (max-width: 600px) {
+    .why-us .feature-grid { grid-template-columns: 1fr !important; }
+}
+
+/* --- Premium Cards --- */
+.why-us .feature-card {
+    background: var(--gc-card-bg) !important;
+    padding: 45px 30px !important;
+    border-radius: 16px !important; 
+    text-align: center !important;
+    text-decoration: none !important;
+    border: 1px solid transparent !important; /* Invisible border for smooth transition */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03) !important; /* Very soft shadow */
+    transition: all 0.4s ease !important;
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    overflow: hidden !important;
+}
+
+/* The elegant top accent line (only visible on hover) */
+.why-us .feature-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-color: var(--gc-green);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+/* --- Icons --- */
+.why-us .feature-card .icon {
+    font-size: 38px !important;
+    margin-bottom: 20px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 80px !important;
+    height: 80px !important;
+    background-color: var(--gc-bg) !important; /* Subtle circle background */
+    border-radius: 50% !important;
+    transition: all 0.4s ease !important;
+}
+
+/* --- Typography --- */
+.why-us .feature-card h3 {
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 1.15rem !important;
+    font-weight: 600 !important;
+    color: var(--gc-dark) !important;
+    margin-bottom: 12px !important;
+    transition: color 0.3s ease !important;
+}
+
+.why-us .feature-card p {
+    font-family: 'Poppins', sans-serif !important;
+    color: var(--gc-text) !important;
+    font-size: 0.9rem !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
+}
+
+/* --- Hover Effects --- */
+.why-us .feature-card:hover {
+    transform: translateY(-8px) !important;
+    box-shadow: 0 20px 40px rgba(39, 94, 61, 0.08) !important; /* Green-tinted shadow */
+}
+
+/* Animate the top accent line */
+.why-us .feature-card:hover::before {
+    transform: scaleX(1);
+}
+
+/* Change icon background to green on hover */
+.why-us .feature-card:hover .icon {
+    background-color: var(--gc-green) !important;
+    transform: translateY(-3px) !important;
+}
+
+.why-us .feature-card:hover h3 {
+    color: var(--gc-green) !important;
+}

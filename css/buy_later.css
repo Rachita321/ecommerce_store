@@ -1,0 +1,695 @@
+/* =========================================================
+   GLOWCARE WISHLIST / BUY LATER PAGE
+========================================================= */
+
+.buy-later-page {
+    min-height: 70vh;
+
+    background:
+        linear-gradient(
+            180deg,
+            #f8fbf8 0%,
+            #ffffff 100%
+        );
+
+    padding-bottom: 80px;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.buy-later-header {
+    text-align: center;
+    padding: 70px 20px 45px;
+}
+
+.buy-later-heading {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.buy-later-subtitle {
+    display: inline-block;
+
+    color: #287b37;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 15px;
+}
+
+.buy-later-heading h1 {
+    margin: 0 0 15px;
+
+    color: #245d2d;
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size: clamp(38px, 5vw, 60px);
+    font-weight: 700;
+}
+
+.buy-later-heading p {
+    max-width: 680px;
+
+    margin: 0 auto;
+
+    color: #718079;
+
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   MAIN CONTAINER
+========================================================= */
+
+.buy-later-container {
+    width: min(1280px, calc(100% - 40px));
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   INFORMATION BAR
+========================================================= */
+
+.buy-later-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+    padding: 22px 26px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5eee6;
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 30px rgba(30, 80, 40, 0.06);
+}
+
+.saved-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.saved-icon {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    color: #2d8539;
+    background: #edf8ef;
+
+    border-radius: 15px;
+
+    font-size: 21px;
+}
+
+.saved-title h2 {
+    margin: 0;
+
+    color: #245d2d;
+
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.saved-title p {
+    margin: 4px 0 0;
+
+    color: #829087;
+
+    font-size: 14px;
+}
+
+.saved-count {
+    padding: 10px 18px;
+
+    color: #287b37;
+    background: #eff8f0;
+
+    border-radius: 50px;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   PRODUCT GRID
+========================================================= */
+
+.buy-later-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+
+/* =========================================================
+   PRODUCT CARD
+========================================================= */
+
+.buy-later-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    overflow: hidden;
+
+    background: #ffffff;
+
+    border: 1px solid #e5eee6;
+    border-radius: 22px;
+
+    box-shadow:
+        0 8px 30px rgba(25, 70, 35, 0.06);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.buy-later-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 18px 40px rgba(25, 70, 35, 0.12);
+}
+
+
+/* =========================================================
+   PRODUCT IMAGE
+========================================================= */
+
+.buy-later-image {
+    position: relative;
+
+    height: 260px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #f8fbf8,
+            #eef7ef
+        );
+}
+
+.buy-later-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    transition:
+        transform 0.35s ease;
+}
+
+.buy-later-card:hover .buy-later-image img {
+    transform: scale(1.05);
+}
+
+
+/* =========================================================
+   REMOVE HEART
+========================================================= */
+
+.remove-later-btn {
+    position: absolute;
+
+    top: 15px;
+    right: 15px;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #e94a4a;
+
+    background: #ffffff;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 5px 18px rgba(0, 0, 0, 0.10);
+
+    text-decoration: none;
+
+    transition:
+        all 0.25s ease;
+
+    z-index: 5;
+}
+
+.remove-later-btn:hover {
+    color: #ffffff;
+
+    background: #e94a4a;
+
+    transform: scale(1.08);
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.buy-later-content {
+    flex: 1;
+
+    padding: 22px 22px 10px;
+}
+
+.buy-later-category {
+    display: inline-block;
+
+    margin-bottom: 8px;
+
+    color: #4c9960;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+}
+
+.buy-later-content h3 {
+    margin: 0 0 12px;
+
+    color: #244f2c;
+
+    font-size: 18px;
+    font-weight: 700;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   WISHLIST PRICE
+========================================================= */
+
+.buy-later-price-box {
+    min-height: 32px;
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 6px;
+
+    margin-top: 8px;
+}
+
+.buy-later-price {
+    color: #1B5E20;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    line-height: 1.2;
+}
+
+.buy-later-price.discounted-price {
+    color: #1B5E20;
+}
+
+.buy-later-old-price {
+    color: #8A8F8B;
+
+    font-size: 11px;
+    font-weight: 400;
+
+    text-decoration: line-through;
+}
+
+.buy-later-discount {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 4px 6px;
+
+    color: #ffffff;
+    background: #E53935;
+
+    border-radius: 5px;
+
+    font-size: 8px;
+    font-weight: 700;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   STOCK
+========================================================= */
+
+.buy-later-stock {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 5px;
+
+    margin-top: 8px;
+
+    font-size: 9px;
+    font-weight: 600;
+}
+
+.buy-later-stock i {
+    font-size: 5px;
+}
+
+.buy-later-stock.in-stock {
+    color: #2E7D32;
+}
+
+.buy-later-stock.out-of-stock {
+    color: #D64545;
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.buy-later-actions {
+    display: flex;
+
+    gap: 10px;
+
+    padding: 15px 22px 22px;
+}
+
+.buy-later-view-btn,
+.buy-later-remove-btn {
+    flex: 1;
+
+    min-height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 10px;
+
+    border-radius: 11px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition:
+        all 0.25s ease;
+}
+
+.buy-later-view-btn {
+    color: #ffffff;
+
+    background: #2e8339;
+}
+
+.buy-later-view-btn:hover {
+    color: #ffffff;
+
+    background: #246d2e;
+
+    transform: translateY(-2px);
+}
+
+.buy-later-remove-btn {
+    color: #d94b4b;
+
+    background: #fff5f5;
+
+    border: 1px solid #f2d5d5;
+}
+
+.buy-later-remove-btn:hover {
+    color: #ffffff;
+
+    background: #d94b4b;
+
+    border-color: #d94b4b;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.empty-buy-later {
+    max-width: 700px;
+
+    margin: 20px auto 0;
+
+    padding: 70px 30px;
+
+    text-align: center;
+
+    background: #ffffff;
+
+    border: 1px solid #e5eee6;
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 35px rgba(30, 80, 40, 0.06);
+}
+
+.empty-heart {
+    width: 90px;
+    height: 90px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 25px;
+
+    color: #6aa874;
+
+    background: #eef8ef;
+
+    border-radius: 50%;
+
+    font-size: 38px;
+}
+
+.empty-buy-later h2 {
+    margin-bottom: 12px;
+
+    color: #245d2d;
+
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.empty-buy-later p {
+    max-width: 500px;
+
+    margin: 0 auto 28px;
+
+    color: #7a8780;
+
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.browse-products-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    padding: 13px 24px;
+
+    color: #ffffff;
+
+    background: #2d8238;
+
+    border-radius: 12px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition:
+        all 0.25s ease;
+}
+
+.browse-products-btn:hover {
+    color: #ffffff;
+
+    background: #246c2e;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   DATABASE ERROR
+========================================================= */
+
+.buy-later-error {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 15px;
+
+    margin-bottom: 30px;
+
+    padding: 18px 22px;
+
+    color: #842029;
+
+    background: #fff5f5;
+
+    border: 1px solid #f2c6c6;
+
+    border-radius: 15px;
+}
+
+.buy-later-error > i {
+    margin-top: 2px;
+
+    font-size: 20px;
+}
+
+.buy-later-error strong {
+    display: block;
+
+    margin-bottom: 4px;
+}
+
+.buy-later-error p {
+    margin: 0;
+
+    font-size: 14px;
+
+    word-break: break-word;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .buy-later-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+}
+
+
+@media (max-width: 850px) {
+
+    .buy-later-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .buy-later-info {
+        align-items: flex-start;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .buy-later-header {
+        padding: 45px 15px 30px;
+    }
+
+    .buy-later-container {
+        width: calc(100% - 24px);
+    }
+
+    .buy-later-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .buy-later-info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .buy-later-image {
+        height: 280px;
+    }
+
+    .buy-later-actions {
+        flex-direction: column;
+    }
+
+    .buy-later-view-btn,
+    .buy-later-remove-btn {
+        width: 100%;
+    }
+
+    .buy-later-price {
+        font-size: 15px;
+    }
+
+    .buy-later-old-price {
+        font-size: 10px;
+    }
+
+    .buy-later-discount {
+        font-size: 7px;
+
+        padding: 3px 5px;
+    }
+
+    .buy-later-stock {
+        font-size: 8px;
+    }
+}
